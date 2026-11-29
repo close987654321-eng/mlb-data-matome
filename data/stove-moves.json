@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28 17:27",
+ "asOf": "2026-11-29 09:01",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -503,6 +503,11 @@
    "pos": "P",
    "big": false
   },
+  "641401": {
+   "nameEn": "Connor Brogdon",
+   "pos": "P",
+   "big": false
+  },
   "641482": {
    "nameEn": "Nestor Cortes",
    "pos": "P",
@@ -545,6 +550,11 @@
   },
   "641941": {
    "nameEn": "Emilio Pagán",
+   "pos": "P",
+   "big": false
+  },
+  "641962": {
+   "nameEn": "CD Pelham",
    "pos": "P",
    "big": false
   },
@@ -676,6 +686,11 @@
   "656180": {
    "nameEn": "Riley Adams",
    "pos": "C",
+   "big": false
+  },
+  "656212": {
+   "nameEn": "Charlie Barnes",
+   "pos": "P",
    "big": false
   },
   "656222": {
@@ -1008,6 +1023,11 @@
    "pos": "OF",
    "big": false
   },
+  "666150": {
+   "nameEn": "Dominic Fletcher",
+   "pos": "RF",
+   "big": false
+  },
   "666158": {
    "nameEn": "Gavin Lux",
    "pos": "LF",
@@ -1127,6 +1147,11 @@
    "nameEn": "Tarik Skubal",
    "pos": "P",
    "big": true
+  },
+  "669413": {
+   "nameEn": "Frainyer Chavez",
+   "pos": "2B",
+   "big": false
   },
   "669422": {
    "nameEn": "Matt Sauer",
@@ -1358,6 +1383,11 @@
    "pos": "P",
    "big": false
   },
+  "678537": {
+   "nameEn": "Kona Takahashi",
+   "pos": "P",
+   "big": false
+  },
   "678576": {
    "nameEn": "Wilkin Ramos",
    "pos": "P",
@@ -1371,6 +1401,11 @@
   "678606": {
    "nameEn": "José A. Ferrer",
    "pos": "P",
+   "big": false
+  },
+  "678760": {
+   "nameEn": "Eddys Leonard",
+   "pos": "SS",
    "big": false
   },
   "678789": {
@@ -1565,6 +1600,11 @@
   },
   "683681": {
    "nameEn": "Jose Gonzalez",
+   "pos": "P",
+   "big": false
+  },
+  "683764": {
+   "nameEn": "Matt Canterino",
    "pos": "P",
    "big": false
   },
@@ -2246,6 +2286,28 @@
  },
  "moves": [
   {
+   "id": "951338",
+   "kind": "signing",
+   "date": "2026-11-28",
+   "playerId": 641816,
+   "nameEn": "Tyler Mahle",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "desc": "Atlanta Braves signed free agent RHP Tyler Mahle.",
+   "tier": 2
+  },
+  {
+   "id": "951388",
+   "kind": "signing",
+   "date": "2026-11-28",
+   "playerId": 656492,
+   "nameEn": "Foster Griffin",
+   "fromTeamId": null,
+   "toTeamId": 114,
+   "desc": "Cleveland Guardians signed free agent LHP Foster Griffin.",
+   "tier": 2
+  },
+  {
    "id": "951331",
    "kind": "signing",
    "date": "2026-11-28",
@@ -2254,6 +2316,39 @@
    "fromTeamId": null,
    "toTeamId": 142,
    "desc": "Minnesota Twins signed free agent RHP Kevin Ginkel.",
+   "tier": 1
+  },
+  {
+   "id": "951339",
+   "kind": "signing",
+   "date": "2026-11-28",
+   "playerId": 673357,
+   "nameEn": "Luis Robert Jr.",
+   "fromTeamId": null,
+   "toTeamId": 110,
+   "desc": "Baltimore Orioles signed free agent CF Luis Robert Jr..",
+   "tier": 1
+  },
+  {
+   "id": "951340",
+   "kind": "signing",
+   "date": "2026-11-28",
+   "playerId": 678537,
+   "nameEn": "Kona Takahashi",
+   "fromTeamId": null,
+   "toTeamId": 109,
+   "desc": "Arizona Diamondbacks signed free agent RHP Kona Takahashi.",
+   "tier": 1
+  },
+  {
+   "id": "951341",
+   "kind": "signing",
+   "date": "2026-11-28",
+   "playerId": 643289,
+   "nameEn": "Mauricio Dubón",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "desc": "Atlanta Braves signed free agent LF Mauricio Dubón.",
    "tier": 1
   },
   {
@@ -2746,6 +2841,18 @@
    "tier": 1
   },
   {
+   "id": "951355",
+   "kind": "signing",
+   "date": "2026-11-25",
+   "playerId": 666150,
+   "nameEn": "Dominic Fletcher",
+   "fromTeamId": null,
+   "toTeamId": 113,
+   "minor": true,
+   "desc": "Cincinnati Reds signed free agent RF Dominic Fletcher to a minor league contract.",
+   "tier": 1
+  },
+  {
    "id": "950958",
    "kind": "signing",
    "date": "2026-11-24",
@@ -2971,6 +3078,54 @@
    "tier": 1
   },
   {
+   "id": "951353",
+   "kind": "signing",
+   "date": "2026-11-24",
+   "playerId": 656212,
+   "nameEn": "Charlie Barnes",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "minor": true,
+   "desc": "Atlanta Braves signed free agent LHP Charlie Barnes to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "951357",
+   "kind": "signing",
+   "date": "2026-11-24",
+   "playerId": 641401,
+   "nameEn": "Connor Brogdon",
+   "fromTeamId": null,
+   "toTeamId": 116,
+   "minor": true,
+   "desc": "Detroit Tigers signed free agent RHP Connor Brogdon to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "951361",
+   "kind": "signing",
+   "date": "2026-11-24",
+   "playerId": 683764,
+   "nameEn": "Matt Canterino",
+   "fromTeamId": null,
+   "toTeamId": 121,
+   "minor": true,
+   "desc": "New York Mets signed free agent RHP Matt Canterino to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "951364",
+   "kind": "signing",
+   "date": "2026-11-24",
+   "playerId": 678760,
+   "nameEn": "Eddys Leonard",
+   "fromTeamId": null,
+   "toTeamId": 121,
+   "minor": true,
+   "desc": "New York Mets signed free agent SS Eddys Leonard to a minor league contract.",
+   "tier": 1
+  },
+  {
    "id": "950946",
    "kind": "signing",
    "date": "2026-11-23",
@@ -3039,6 +3194,30 @@
    "toTeamId": 147,
    "minor": true,
    "desc": "New York Yankees signed free agent LHP Diego Rincones to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "951359",
+   "kind": "signing",
+   "date": "2026-11-23",
+   "playerId": 641962,
+   "nameEn": "CD Pelham",
+   "fromTeamId": null,
+   "toTeamId": 117,
+   "minor": true,
+   "desc": "Houston Astros signed free agent LHP CD Pelham to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "951367",
+   "kind": "signing",
+   "date": "2026-11-23",
+   "playerId": 669413,
+   "nameEn": "Frainyer Chavez",
+   "fromTeamId": null,
+   "toTeamId": 140,
+   "minor": true,
+   "desc": "Texas Rangers signed free agent 2B Frainyer Chavez to a minor league contract.",
    "tier": 1
   },
   {
