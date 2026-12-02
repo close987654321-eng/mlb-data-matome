@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-01 15:07",
+ "asOf": "2026-12-02 12:34",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -376,6 +376,11 @@
   "609280": {
    "nameEn": "Miguel Andujar",
    "pos": "DH",
+   "big": false
+  },
+  "621074": {
+   "nameEn": "Michael Rucker",
+   "pos": "P",
    "big": false
   },
   "621097": {
@@ -923,6 +928,11 @@
    "pos": "P",
    "big": false
   },
+  "663929": {
+   "nameEn": "Riley Thompson",
+   "pos": "P",
+   "big": false
+  },
   "663941": {
    "nameEn": "Tristan Beck",
    "pos": "P",
@@ -1333,9 +1343,19 @@
    "pos": "SS",
    "big": false
   },
+  "676510": {
+   "nameEn": "Nolan Hoffman",
+   "pos": "P",
+   "big": false
+  },
   "676572": {
    "nameEn": "Eric Wagaman",
    "pos": "1B",
+   "big": false
+  },
+  "676609": {
+   "nameEn": "José Caballero",
+   "pos": "SS",
    "big": false
   },
   "676664": {
@@ -1718,6 +1738,11 @@
    "pos": "P",
    "big": false
   },
+  "687394": {
+   "nameEn": "Jack Brannigan",
+   "pos": "SS",
+   "big": false
+  },
   "687529": {
    "nameEn": "Grant McCray",
    "pos": "CF",
@@ -2068,6 +2093,11 @@
    "pos": "P",
    "big": false
   },
+  "807747": {
+   "nameEn": "Rikuu Nishida",
+   "pos": "RF",
+   "big": false
+  },
   "808220": {
    "nameEn": "Raimundo De Los Santos",
    "pos": "SS",
@@ -2101,6 +2131,11 @@
   "821689": {
    "nameEn": "Francisco Espinoza",
    "pos": "C",
+   "big": false
+  },
+  "824720": {
+   "nameEn": "Nathan Taylor",
+   "pos": "P",
    "big": false
   },
   "825652": {
@@ -2150,6 +2185,11 @@
   },
   "837879": {
    "nameEn": "Angel Roa",
+   "pos": "P",
+   "big": false
+  },
+  "838104": {
+   "nameEn": "Garrett Brewer",
    "pos": "P",
    "big": false
   },
@@ -2315,6 +2355,309 @@
   }
  },
  "moves": [
+  {
+   "id": "951499",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 673548,
+   "nameEn": "Seiya Suzuki",
+   "fromTeamId": null,
+   "toTeamId": 135,
+   "desc": "San Diego Padres signed free agent RF Seiya Suzuki.",
+   "tier": 3
+  },
+  {
+   "id": "trade-951537",
+   "kind": "trade",
+   "date": "2026-12-01",
+   "desc": "Colorado Rockies traded LHP Garrett Brewer to Chicago White Sox for RF Rikuu Nishida.",
+   "players": [
+    {
+     "id": 807747,
+     "nameEn": "Rikuu Nishida",
+     "fromTeamId": 145,
+     "toTeamId": 115
+    },
+    {
+     "id": 838104,
+     "nameEn": "Garrett Brewer",
+     "fromTeamId": 115,
+     "toTeamId": 145
+    }
+   ],
+   "teamIds": [
+    115,
+    145
+   ],
+   "tier": 3
+  },
+  {
+   "id": "951470",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 592332,
+   "nameEn": "Kevin Gausman",
+   "fromTeamId": null,
+   "toTeamId": 116,
+   "desc": "Detroit Tigers signed free agent RHP Kevin Gausman.",
+   "tier": 2
+  },
+  {
+   "id": "951498",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 650633,
+   "nameEn": "Michael King",
+   "fromTeamId": null,
+   "toTeamId": 135,
+   "desc": "San Diego Padres signed free agent RHP Michael King.",
+   "tier": 2
+  },
+  {
+   "id": "951501",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 664034,
+   "nameEn": "Ty France",
+   "fromTeamId": null,
+   "toTeamId": 135,
+   "desc": "San Diego Padres signed free agent 1B Ty France.",
+   "tier": 2
+  },
+  {
+   "id": "951532",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 650402,
+   "nameEn": "Gleyber Torres",
+   "fromTeamId": null,
+   "toTeamId": 143,
+   "desc": "Philadelphia Phillies signed free agent 2B Gleyber Torres.",
+   "tier": 2
+  },
+  {
+   "id": "951562",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 545341,
+   "nameEn": "Randal Grichuk",
+   "fromTeamId": null,
+   "toTeamId": 146,
+   "desc": "Miami Marlins signed free agent DH Randal Grichuk.",
+   "tier": 2
+  },
+  {
+   "id": "951563",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 650333,
+   "nameEn": "Luis Arraez",
+   "fromTeamId": null,
+   "toTeamId": 147,
+   "desc": "New York Yankees signed free agent 1B Luis Arraez.",
+   "tier": 2
+  },
+  {
+   "id": "951564",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 605280,
+   "nameEn": "Clay Holmes",
+   "fromTeamId": null,
+   "toTeamId": 119,
+   "desc": "Los Angeles Dodgers signed free agent RHP Clay Holmes.",
+   "tier": 2
+  },
+  {
+   "id": "951492",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 445276,
+   "nameEn": "Kenley Jansen",
+   "fromTeamId": null,
+   "toTeamId": 137,
+   "desc": "San Francisco Giants signed free agent RHP Kenley Jansen.",
+   "tier": 1
+  },
+  {
+   "id": "951502",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 669456,
+   "nameEn": "Shane Bieber",
+   "fromTeamId": null,
+   "toTeamId": 135,
+   "desc": "San Diego Padres signed free agent RHP Shane Bieber.",
+   "tier": 1
+  },
+  {
+   "id": "951523",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 571510,
+   "nameEn": "Matthew Boyd",
+   "fromTeamId": null,
+   "toTeamId": 139,
+   "desc": "Tampa Bay Rays signed free agent LHP Matthew Boyd.",
+   "tier": 1
+  },
+  {
+   "id": "951524",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 605488,
+   "nameEn": "Jeffrey Springs",
+   "fromTeamId": null,
+   "toTeamId": 139,
+   "desc": "Tampa Bay Rays signed free agent LHP Jeffrey Springs.",
+   "tier": 1
+  },
+  {
+   "id": "951527",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 518886,
+   "nameEn": "Craig Kimbrel",
+   "fromTeamId": null,
+   "toTeamId": 118,
+   "desc": "Kansas City Royals signed free agent RHP Craig Kimbrel.",
+   "tier": 1
+  },
+  {
+   "id": "951530",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 664702,
+   "nameEn": "Myles Straw",
+   "fromTeamId": null,
+   "toTeamId": 118,
+   "desc": "Kansas City Royals signed free agent CF Myles Straw.",
+   "tier": 1
+  },
+  {
+   "id": "951531",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 595345,
+   "nameEn": "Steven Okert",
+   "fromTeamId": null,
+   "toTeamId": 142,
+   "desc": "Minnesota Twins signed free agent LHP Steven Okert.",
+   "tier": 1
+  },
+  {
+   "id": "951533",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 657656,
+   "nameEn": "Ramón Laureano",
+   "fromTeamId": null,
+   "toTeamId": 143,
+   "desc": "Philadelphia Phillies signed free agent OF Ramón Laureano.",
+   "tier": 1
+  },
+  {
+   "id": "951536",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 662139,
+   "nameEn": "Daulton Varsho",
+   "fromTeamId": null,
+   "toTeamId": 143,
+   "desc": "Philadelphia Phillies signed free agent CF Daulton Varsho.",
+   "tier": 1
+  },
+  {
+   "id": "951545",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 663929,
+   "nameEn": "Riley Thompson",
+   "fromTeamId": null,
+   "toTeamId": 121,
+   "desc": "New York Mets signed free agent RHP Riley Thompson.",
+   "tier": 1
+  },
+  {
+   "id": "951547",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 676664,
+   "nameEn": "JP Sears",
+   "fromTeamId": null,
+   "toTeamId": 134,
+   "desc": "Pittsburgh Pirates signed free agent LHP JP Sears.",
+   "tier": 1
+  },
+  {
+   "id": "951561",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 650644,
+   "nameEn": "Aaron Civale",
+   "fromTeamId": null,
+   "toTeamId": 111,
+   "desc": "Boston Red Sox signed free agent RHP Aaron Civale.",
+   "tier": 1
+  },
+  {
+   "id": "951566",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 545121,
+   "nameEn": "Ildemaro Vargas",
+   "fromTeamId": null,
+   "toTeamId": 146,
+   "desc": "Miami Marlins signed free agent 1B Ildemaro Vargas.",
+   "tier": 1
+  },
+  {
+   "id": "951570",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 643396,
+   "nameEn": "Isiah Kiner-Falefa",
+   "fromTeamId": null,
+   "toTeamId": 133,
+   "desc": "Athletics signed free agent 2B Isiah Kiner-Falefa.",
+   "tier": 1
+  },
+  {
+   "id": "trade-951525",
+   "kind": "trade",
+   "date": "2026-12-01",
+   "desc": "Pittsburgh Pirates traded SS Jack Brannigan to Kansas City Royals for RHP Nolan Hoffman.",
+   "players": [
+    {
+     "id": 676510,
+     "nameEn": "Nolan Hoffman",
+     "fromTeamId": 118,
+     "toTeamId": 134
+    },
+    {
+     "id": 687394,
+     "nameEn": "Jack Brannigan",
+     "fromTeamId": 134,
+     "toTeamId": 118
+    }
+   ],
+   "teamIds": [
+    118,
+    134
+   ],
+   "tier": 1
+  },
+  {
+   "id": "951467",
+   "kind": "signing",
+   "date": "2026-11-30",
+   "playerId": 684007,
+   "nameEn": "Shota Imanaga",
+   "fromTeamId": null,
+   "toTeamId": 140,
+   "desc": "Texas Rangers signed free agent LHP Shota Imanaga.",
+   "tier": 3
+  },
   {
    "id": "951429",
    "kind": "signing",
@@ -2502,6 +2845,37 @@
    "fromTeamId": null,
    "toTeamId": 138,
    "desc": "St. Louis Cardinals signed free agent RHP Griffin Canning.",
+   "tier": 1
+  },
+  {
+   "id": "trade-951468",
+   "kind": "trade",
+   "date": "2026-11-30",
+   "desc": "New York Yankees traded SS José Caballero to Seattle Mariners for RHP Michael Rucker and RHP Nathan Taylor.",
+   "players": [
+    {
+     "id": 621074,
+     "nameEn": "Michael Rucker",
+     "fromTeamId": 136,
+     "toTeamId": 147
+    },
+    {
+     "id": 676609,
+     "nameEn": "José Caballero",
+     "fromTeamId": 147,
+     "toTeamId": 136
+    },
+    {
+     "id": 824720,
+     "nameEn": "Nathan Taylor",
+     "fromTeamId": 136,
+     "toTeamId": 147
+    }
+   ],
+   "teamIds": [
+    136,
+    147
+   ],
    "tier": 1
   },
   {
