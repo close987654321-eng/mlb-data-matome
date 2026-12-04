@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03 12:07",
+ "asOf": "2026-12-05 07:44",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -348,6 +348,11 @@
    "pos": "P",
    "big": false
   },
+  "606115": {
+   "nameEn": "Orlando Arcia",
+   "pos": "SS",
+   "big": false
+  },
   "606303": {
    "nameEn": "Joel Payamps",
    "pos": "P",
@@ -486,6 +491,11 @@
   "622761": {
    "nameEn": "Jorge Mateo",
    "pos": "SS",
+   "big": false
+  },
+  "622780": {
+   "nameEn": "Angel Perdomo",
+   "pos": "P",
    "big": false
   },
   "623149": {
@@ -950,6 +960,11 @@
   },
   "663460": {
    "nameEn": "Kris Bubic",
+   "pos": "P",
+   "big": false
+  },
+  "663534": {
+   "nameEn": "Nash Walters",
    "pos": "P",
    "big": false
   },
@@ -2153,6 +2168,11 @@
    "pos": "P",
    "big": false
   },
+  "691191": {
+   "nameEn": "Jose Salas",
+   "pos": "2B",
+   "big": false
+  },
   "691263": {
    "nameEn": "Esmerlin Vinicio",
    "pos": "P",
@@ -2488,6 +2508,11 @@
    "pos": "P",
    "big": false
   },
+  "814499": {
+   "nameEn": "Brady Cerkownyk",
+   "pos": "C",
+   "big": false
+  },
   "815132": {
    "nameEn": "Gavin Perry",
    "pos": "P",
@@ -2713,6 +2738,11 @@
    "pos": "P",
    "big": false
   },
+  "845238": {
+   "nameEn": "Enexis Antunez",
+   "pos": "OF",
+   "big": false
+  },
   "845254": {
    "nameEn": "Jesus Rios",
    "pos": "P",
@@ -2816,6 +2846,42 @@
  },
  "moves": [
   {
+   "id": "951978",
+   "kind": "signing",
+   "date": "2026-12-04",
+   "playerId": 845238,
+   "nameEn": "Enexis Antunez",
+   "fromTeamId": null,
+   "toTeamId": 115,
+   "minor": true,
+   "desc": "Colorado Rockies signed free agent OF Enexis Antunez to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "951982",
+   "kind": "signing",
+   "date": "2026-12-03",
+   "playerId": 663534,
+   "nameEn": "Nash Walters",
+   "fromTeamId": null,
+   "toTeamId": 111,
+   "minor": true,
+   "desc": "Boston Red Sox signed free agent RHP Nash Walters to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "951984",
+   "kind": "signing",
+   "date": "2026-12-03",
+   "playerId": 606115,
+   "nameEn": "Orlando Arcia",
+   "fromTeamId": null,
+   "toTeamId": 113,
+   "minor": true,
+   "desc": "Cincinnati Reds signed free agent SS Orlando Arcia to a minor league contract.",
+   "tier": 1
+  },
+  {
    "id": "951857",
    "kind": "signing",
    "date": "2026-12-02",
@@ -2837,6 +2903,18 @@
    "toTeamId": 109,
    "minor": true,
    "desc": "Arizona Diamondbacks signed free agent LHP Heilin Flores to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "951980",
+   "kind": "signing",
+   "date": "2026-12-02",
+   "playerId": 622780,
+   "nameEn": "Angel Perdomo",
+   "fromTeamId": null,
+   "toTeamId": 110,
+   "minor": true,
+   "desc": "Baltimore Orioles signed free agent LHP Angel Perdomo to a minor league contract.",
    "tier": 1
   },
   {
@@ -3693,6 +3771,30 @@
    "toTeamId": 120,
    "minor": true,
    "desc": "Washington Nationals signed free agent LHP Ken Waldichuk to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "951986",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 691191,
+   "nameEn": "Jose Salas",
+   "fromTeamId": null,
+   "toTeamId": 114,
+   "minor": true,
+   "desc": "Cleveland Guardians signed free agent 2B Jose Salas to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "951988",
+   "kind": "signing",
+   "date": "2026-12-01",
+   "playerId": 814499,
+   "nameEn": "Brady Cerkownyk",
+   "fromTeamId": null,
+   "toTeamId": 120,
+   "minor": true,
+   "desc": "Washington Nationals signed free agent C Brady Cerkownyk to a minor league contract.",
    "tier": 1
   },
   {
