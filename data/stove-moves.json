@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05 07:44",
+ "asOf": "2026-12-08 08:17",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -1903,6 +1903,11 @@
    "pos": "LF",
    "big": false
   },
+  "682719": {
+   "nameEn": "Jose Atencio",
+   "pos": "P",
+   "big": false
+  },
   "682769": {
    "nameEn": "Eiberson Castellano",
    "pos": "P",
@@ -2879,6 +2884,18 @@
    "toTeamId": 113,
    "minor": true,
    "desc": "Cincinnati Reds signed free agent SS Orlando Arcia to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952104",
+   "kind": "signing",
+   "date": "2026-12-03",
+   "playerId": 682719,
+   "nameEn": "Jose Atencio",
+   "fromTeamId": null,
+   "toTeamId": 111,
+   "minor": true,
+   "desc": "Boston Red Sox signed free agent RHP Jose Atencio to a minor league contract.",
    "tier": 1
   },
   {
