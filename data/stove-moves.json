@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-08 08:17",
+ "asOf": "2026-12-09 08:46",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -2123,6 +2123,11 @@
    "pos": "P",
    "big": false
   },
+  "687841": {
+   "nameEn": "Andrew Magno",
+   "pos": "P",
+   "big": false
+  },
   "687847": {
    "nameEn": "Marc Church",
    "pos": "P",
@@ -2623,6 +2628,11 @@
    "pos": "P",
    "big": false
   },
+  "843822": {
+   "nameEn": "Jens Mejia",
+   "pos": "P",
+   "big": false
+  },
   "844110": {
    "nameEn": "Kelvin De La Rosa",
    "pos": "P",
@@ -2695,11 +2705,6 @@
   },
   "845228": {
    "nameEn": "Eliud Yndriago",
-   "pos": "P",
-   "big": false
-  },
-  "845229": {
-   "nameEn": "Antonio Hernandez",
    "pos": "P",
    "big": false
   },
@@ -2847,9 +2852,72 @@
    "nameEn": "Heilin Flores",
    "pos": "P",
    "big": false
+  },
+  "845280": {
+   "nameEn": "Anier Quinones",
+   "pos": "P",
+   "big": false
+  },
+  "845281": {
+   "nameEn": "Josual Nunez",
+   "pos": "IF",
+   "big": false
+  },
+  "845282": {
+   "nameEn": "Moises Esparragoza",
+   "pos": "P",
+   "big": false
   }
  },
  "moves": [
+  {
+   "id": "952161",
+   "kind": "signing",
+   "date": "2026-12-08",
+   "playerId": 843822,
+   "nameEn": "Jens Mejia",
+   "fromTeamId": null,
+   "toTeamId": 139,
+   "minor": true,
+   "desc": "Tampa Bay Rays signed free agent RHP Jens Mejia to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952155",
+   "kind": "signing",
+   "date": "2026-12-07",
+   "playerId": 687841,
+   "nameEn": "Andrew Magno",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "minor": true,
+   "desc": "Atlanta Braves signed free agent LHP Andrew Magno to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952159",
+   "kind": "signing",
+   "date": "2026-12-07",
+   "playerId": 845280,
+   "nameEn": "Anier Quinones",
+   "fromTeamId": null,
+   "toTeamId": 113,
+   "minor": true,
+   "desc": "Cincinnati Reds signed free agent RHP Anier Quinones to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952160",
+   "kind": "signing",
+   "date": "2026-12-05",
+   "playerId": 845281,
+   "nameEn": "Josual Nunez",
+   "fromTeamId": null,
+   "toTeamId": 112,
+   "minor": true,
+   "desc": "Chicago Cubs signed free agent IF Josual Nunez to a minor league contract.",
+   "tier": 1
+  },
   {
    "id": "951978",
    "kind": "signing",
@@ -2860,6 +2928,18 @@
    "toTeamId": 115,
    "minor": true,
    "desc": "Colorado Rockies signed free agent OF Enexis Antunez to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952162",
+   "kind": "signing",
+   "date": "2026-12-04",
+   "playerId": 845282,
+   "nameEn": "Moises Esparragoza",
+   "fromTeamId": null,
+   "toTeamId": 143,
+   "minor": true,
+   "desc": "Philadelphia Phillies signed free agent RHP Moises Esparragoza to a minor league contract.",
    "tier": 1
   },
   {
@@ -8164,18 +8244,6 @@
    "toTeamId": 135,
    "minor": true,
    "desc": "San Diego Padres signed free agent RHP Gerardo Salas to a minor league contract.",
-   "tier": 1
-  },
-  {
-   "id": "950756",
-   "kind": "signing",
-   "date": "2026-11-06",
-   "playerId": 845229,
-   "nameEn": "Antonio Hernandez",
-   "fromTeamId": null,
-   "toTeamId": 135,
-   "minor": true,
-   "desc": "San Diego Padres signed free agent LHP Antonio Hernandez to a minor league contract.",
    "tier": 1
   },
   {
