@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09 08:46",
+ "asOf": "2026-12-10 12:39",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -1373,6 +1373,11 @@
    "pos": "LF",
    "big": false
   },
+  "669912": {
+   "nameEn": "Kirby Snead",
+   "pos": "P",
+   "big": false
+  },
   "669947": {
    "nameEn": "Jesse Scholtens",
    "pos": "P",
@@ -1805,6 +1810,11 @@
   },
   "681006": {
    "nameEn": "Josh Simpson",
+   "pos": "P",
+   "big": false
+  },
+  "681077": {
+   "nameEn": "Michael Knorr",
    "pos": "P",
    "big": false
   },
@@ -2871,6 +2881,25 @@
  },
  "moves": [
   {
+   "id": "trade-952366",
+   "kind": "trade",
+   "date": "2026-12-09",
+   "desc": "Houston Astros traded RHP Michael Knorr to Cleveland Guardians for Future Considerations. International Bonus Pool Money.",
+   "players": [
+    {
+     "id": 681077,
+     "nameEn": "Michael Knorr",
+     "fromTeamId": 117,
+     "toTeamId": 114
+    }
+   ],
+   "teamIds": [
+    114,
+    117
+   ],
+   "tier": 1
+  },
+  {
    "id": "952161",
    "kind": "signing",
    "date": "2026-12-08",
@@ -2880,6 +2909,18 @@
    "toTeamId": 139,
    "minor": true,
    "desc": "Tampa Bay Rays signed free agent RHP Jens Mejia to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952223",
+   "kind": "signing",
+   "date": "2026-12-08",
+   "playerId": 669912,
+   "nameEn": "Kirby Snead",
+   "fromTeamId": null,
+   "toTeamId": 143,
+   "minor": true,
+   "desc": "Philadelphia Phillies signed free agent LHP Kirby Snead to a minor league contract.",
    "tier": 1
   },
   {
