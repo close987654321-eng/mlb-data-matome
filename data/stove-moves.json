@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-10 12:39",
+ "asOf": "2026-12-11 03:57",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -866,6 +866,11 @@
   "656849": {
    "nameEn": "David Peterson",
    "pos": "P",
+   "big": false
+  },
+  "656976": {
+   "nameEn": "Pavin Smith",
+   "pos": "1B",
    "big": false
   },
   "657041": {
@@ -2023,6 +2028,11 @@
    "pos": "CF",
    "big": false
   },
+  "686445": {
+   "nameEn": "Sammy Siani",
+   "pos": "OF",
+   "big": false
+  },
   "686544": {
    "nameEn": "Nestor Lorant",
    "pos": "P",
@@ -2258,6 +2268,11 @@
    "pos": "P",
    "big": false
   },
+  "692369": {
+   "nameEn": "José Davila",
+   "pos": "P",
+   "big": false
+  },
   "692401": {
    "nameEn": "Gerardo Salas",
    "pos": "P",
@@ -2360,6 +2375,11 @@
   },
   "695445": {
    "nameEn": "Chase Lee",
+   "pos": "P",
+   "big": false
+  },
+  "695589": {
+   "nameEn": "Ocean Gabonia",
    "pos": "P",
    "big": false
   },
@@ -2558,6 +2578,11 @@
    "pos": "P",
    "big": false
   },
+  "825440": {
+   "nameEn": "Steven Lugo",
+   "pos": "SS",
+   "big": false
+  },
   "825479": {
    "nameEn": "Luis De Leon",
    "pos": "C",
@@ -2586,6 +2611,11 @@
   "831664": {
    "nameEn": "Teruaki Sato",
    "pos": "3B",
+   "big": false
+  },
+  "832322": {
+   "nameEn": "Freilyn Reyes",
+   "pos": "SS",
    "big": false
   },
   "832560": {
@@ -2635,6 +2665,11 @@
   },
   "842879": {
    "nameEn": "Luis Pineda",
+   "pos": "P",
+   "big": false
+  },
+  "843537": {
+   "nameEn": "Jhostyn Medina",
    "pos": "P",
    "big": false
   },
@@ -2877,9 +2912,85 @@
    "nameEn": "Moises Esparragoza",
    "pos": "P",
    "big": false
+  },
+  "845286": {
+   "nameEn": "Christ Nunez",
+   "pos": "P",
+   "big": false
+  },
+  "845287": {
+   "nameEn": "Benito Rodriguez",
+   "pos": "P",
+   "big": false
+  },
+  "845288": {
+   "nameEn": "Diego Meza",
+   "pos": "P",
+   "big": false
+  },
+  "845289": {
+   "nameEn": "Wilger Moreno",
+   "pos": "P",
+   "big": false
+  },
+  "845290": {
+   "nameEn": "Jose Galarraga",
+   "pos": "P",
+   "big": false
+  },
+  "845291": {
+   "nameEn": "Enmanuel Lafalaise",
+   "pos": "P",
+   "big": false
+  },
+  "845293": {
+   "nameEn": "Roser Reynoso",
+   "pos": "P",
+   "big": false
+  },
+  "845295": {
+   "nameEn": "Andripher Vizcaino",
+   "pos": "OF",
+   "big": false
   }
  },
  "moves": [
+  {
+   "id": "952415",
+   "kind": "signing",
+   "date": "2026-12-10",
+   "playerId": 845290,
+   "nameEn": "Jose Galarraga",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "minor": true,
+   "desc": "Atlanta Braves signed free agent RHP Jose Galarraga to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952404",
+   "kind": "signing",
+   "date": "2026-12-09",
+   "playerId": 843537,
+   "nameEn": "Jhostyn Medina",
+   "fromTeamId": null,
+   "toTeamId": 114,
+   "minor": true,
+   "desc": "Cleveland Guardians signed free agent RHP Jhostyn Medina to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952411",
+   "kind": "signing",
+   "date": "2026-12-09",
+   "playerId": 686445,
+   "nameEn": "Sammy Siani",
+   "fromTeamId": null,
+   "toTeamId": 136,
+   "minor": true,
+   "desc": "Seattle Mariners signed free agent OF Sammy Siani to a minor league contract.",
+   "tier": 1
+  },
   {
    "id": "trade-952366",
    "kind": "trade",
@@ -2924,6 +3035,126 @@
    "tier": 1
   },
   {
+   "id": "952401",
+   "kind": "signing",
+   "date": "2026-12-08",
+   "playerId": 656976,
+   "nameEn": "Pavin Smith",
+   "fromTeamId": null,
+   "toTeamId": 113,
+   "minor": true,
+   "desc": "Cincinnati Reds signed free agent 1B Pavin Smith to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952405",
+   "kind": "signing",
+   "date": "2026-12-08",
+   "playerId": 695589,
+   "nameEn": "Ocean Gabonia",
+   "fromTeamId": null,
+   "toTeamId": 117,
+   "minor": true,
+   "desc": "Houston Astros signed free agent RHP Ocean Gabonia to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952408",
+   "kind": "signing",
+   "date": "2026-12-08",
+   "playerId": 845287,
+   "nameEn": "Benito Rodriguez",
+   "fromTeamId": null,
+   "toTeamId": 117,
+   "minor": true,
+   "desc": "Houston Astros signed free agent RHP Benito Rodriguez to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952413",
+   "kind": "signing",
+   "date": "2026-12-08",
+   "playerId": 845288,
+   "nameEn": "Diego Meza",
+   "fromTeamId": null,
+   "toTeamId": 137,
+   "minor": true,
+   "desc": "San Francisco Giants signed free agent LHP Diego Meza to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952414",
+   "kind": "signing",
+   "date": "2026-12-08",
+   "playerId": 845289,
+   "nameEn": "Wilger Moreno",
+   "fromTeamId": null,
+   "toTeamId": 137,
+   "minor": true,
+   "desc": "San Francisco Giants signed free agent RHP Wilger Moreno to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952416",
+   "kind": "signing",
+   "date": "2026-12-08",
+   "playerId": 845291,
+   "nameEn": "Enmanuel Lafalaise",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "minor": true,
+   "desc": "Atlanta Braves signed free agent RHP Enmanuel Lafalaise to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952417",
+   "kind": "signing",
+   "date": "2026-12-08",
+   "playerId": 825440,
+   "nameEn": "Steven Lugo",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "minor": true,
+   "desc": "Atlanta Braves signed free agent SS Steven Lugo to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952418",
+   "kind": "signing",
+   "date": "2026-12-08",
+   "playerId": 832322,
+   "nameEn": "Freilyn Reyes",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "minor": true,
+   "desc": "Atlanta Braves signed free agent SS Freilyn Reyes to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952419",
+   "kind": "signing",
+   "date": "2026-12-08",
+   "playerId": 845293,
+   "nameEn": "Roser Reynoso",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "minor": true,
+   "desc": "Atlanta Braves signed free agent RHP Roser Reynoso to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952420",
+   "kind": "signing",
+   "date": "2026-12-08",
+   "playerId": 845295,
+   "nameEn": "Andripher Vizcaino",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "minor": true,
+   "desc": "Atlanta Braves signed free agent OF Andripher Vizcaino to a minor league contract.",
+   "tier": 1
+  },
+  {
    "id": "952155",
    "kind": "signing",
    "date": "2026-12-07",
@@ -2945,6 +3176,18 @@
    "toTeamId": 113,
    "minor": true,
    "desc": "Cincinnati Reds signed free agent RHP Anier Quinones to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952407",
+   "kind": "signing",
+   "date": "2026-12-07",
+   "playerId": 845286,
+   "nameEn": "Christ Nunez",
+   "fromTeamId": null,
+   "toTeamId": 117,
+   "minor": true,
+   "desc": "Houston Astros signed free agent RHP Christ Nunez to a minor league contract.",
    "tier": 1
   },
   {
@@ -6563,6 +6806,18 @@
    "toTeamId": 113,
    "minor": true,
    "desc": "Cincinnati Reds signed free agent RHP Kleiwer Rodriguez to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952397",
+   "kind": "signing",
+   "date": "2026-11-20",
+   "playerId": 692369,
+   "nameEn": "José Davila",
+   "fromTeamId": null,
+   "toTeamId": 109,
+   "minor": true,
+   "desc": "Arizona Diamondbacks signed free agent RHP José Davila to a minor league contract.",
    "tier": 1
   },
   {
