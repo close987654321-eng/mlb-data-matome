@@ -133,16 +133,16 @@ export const NPB_PROSPECTS: NpbProspect[] = [
     },
     postingWatch: {
       level: 'expected',
-      asOf: '2026-11-23',
+      asOf: '2026-12-11',
       headline: {
-        ja: '阪神が11月2日、ポスティングの申請がMLBに受理されたと発表し、全30球団との交渉が始まった（スポーツ報知）。11月中の決着を目指している。交渉期間は受理から45日間。メッツ・ヤンキース・ドジャース・フィリーズ・ブルージェイズ・パドレスの関心が報じられている。',
-        en: 'Hanshin announced on November 2 that MLB has accepted its posting application, opening talks with all 30 clubs (Sports Hochi). He aims to settle within November. The window is 45 days from acceptance. The Mets, Yankees, Dodgers, Phillies, Blue Jays and Padres have all been linked.',
+        ja: 'カブスと6年総額1億2000万ドルで契約した（Full-Count・12月2日。ESPNのパッサン記者が11月25日に合意を報じた）。日本人野手のポスティングで史上最高額。阪神からのポスティングで、ロックアウト前に決着した。',
+        en: 'He signed with the Cubs for six years and $120 million (Full-Count, Dec. 2; ESPN\'s Jeff Passan reported the agreement on Nov. 25), the largest posting deal ever for a Japanese position player. It was settled before the lockout.',
       },
       route: 'posting',
-      steps: { approved: '2026-10-19', filed: '2026-11-01', talks: '2026-11-02', until: '2026-12-17' },
+      steps: { approved: '2026-10-19', filed: '2026-11-01', talks: '2026-11-02', until: '2026-12-17', signed: '2026-11-25' },
       window: {
-        ja: '阪神は10月19日に容認を発表し、日本シリーズが10月28日に終わって、11月1日から申請できるようになった（NPBの受付は12月15日まで）。交渉期間は通常、MLBの公示の翌日から45日間。ただし中日スポーツ（10月29日）によると、MLB機構はロックアウト中に交渉期間を止める選手会の案を拒否し、ロックアウトに入れば12月1日までに契約する必要があるとの見解を伝えた。2021年の鈴木誠也のときは期間が止まり、ロックアウト明けに契約できた。期間内に契約しなければ2027年は阪神に戻る。',
-        en: 'Hanshin announced its approval on October 19; the Japan Series ended on October 28 and filings opened on November 1 (NPB accepts them through December 15). The window normally runs 45 days from the day after MLB posts him. But Chunichi Sports reported on October 29 that MLB rejected the union\u2019s request to pause posting windows during a lockout, and said posted players would have to sign by December 1 if one begins. In 2021 the window was paused, and Seiya Suzuki signed after the lockout ended. If he does not sign within the window, he returns to Hanshin for 2027.',
+        ja: '契約は決まり、ポスティングの交渉は終わった。次は2027年シーズンの開幕（3月25日予定）に向けた準備で、ロックアウトが長引けば開幕日に影響する。',
+        en: 'The deal is done and the posting window is over. Next is preparation for the 2027 opener (scheduled for March 25), which a long lockout could affect.',
       },
       marketValue: [
         {
@@ -167,6 +167,13 @@ export const NPB_PROSPECTS: NpbProspect[] = [
         { ja: 'パドレス', en: 'Padres' },
       ],
       timeline: [
+        {
+          date: '2026-12-02',
+          ja: 'Full-Countは、佐藤輝明がカブスと6年総額1億2000万ドルで契約したと伝えた。アジア人野手として史上最高額で、ロックアウトが始まる前にまとまった日本人6選手の1人。',
+          en: 'Full-Count reports Teruaki Sato signed with the Cubs for six years and $120 million, the largest contract ever for an Asian position player and one of six Japanese players who signed before the lockout began.',
+          source: 'https://full-count.jp/2026/12/02/post2053416/',
+          sourceName: 'Full-Count',
+        },
         {
           date: '2026-11-23',
           ja: 'スポニチアネックスによると、佐藤輝明はフィリーズ、メッツ、ヤンキースなど7球団と面談を終えたことが11月22日に分かった。紙面は、フィリーズとメッツがすでにオファーを出したとみられると伝え、事実上の交渉期限は米国時間12月1日（日本時間2日）で、早ければ米国の感謝祭（26日）より前に契約がまとまる可能性があると書いた。',
@@ -348,16 +355,16 @@ export const NPB_PROSPECTS: NpbProspect[] = [
     },
     postingWatch: {
       level: 'expected',
-      asOf: '2026-11-22',
+      asOf: '2026-12-11',
       headline: {
-        ja: '佐藤輝明・平良海馬とともに米国時間11月2日にポスティングで公示され、MLB全30球団との交渉が始まった（AP）。交渉期限は日本時間12月17日午前7時（米東部時間12月16日午後5時）。日本ハムは11月1日にメジャー挑戦を承認し、申請手続きを始めていた。',
-        en: 'He was posted on Nov. 2 ET along with Teruaki Sato and Kaima Taira, opening talks with all 30 MLB clubs (AP). The window closes at 5 p.m. ET on Dec. 16 (7 a.m. Dec. 17 Japan time). Nippon-Ham had approved his MLB bid and begun the filing process on Nov. 1.',
+        ja: 'カブスと1年契約を結んだ（スポニチアネックス・12月2日付）。2027年の年俸は700万ドルで、2028年は球団オプション1100万ドル（破棄時のバイアウト100万ドル）。MLB公式のフェインサンド記者の投稿に基づく。',
+        en: 'He signed a one-year deal with the Cubs (Sponichi Annex, Dec. 2). He earns $7 million in 2027, with an $11 million club option for 2028 and a $1 million buyout, per MLB.com\'s Mark Feinsand.',
       },
       route: 'posting',
-      steps: { approved: '2026-11-01', filed: '2026-11-01', talks: '2026-11-02', until: '2026-12-17' },
+      steps: { approved: '2026-11-01', filed: '2026-11-01', talks: '2026-11-02', until: '2026-12-17', signed: '2026-12-02' },
       window: {
-        ja: '米国時間11月2日に公示され、交渉期限は日本時間12月17日午前7時（米東部時間12月16日午後5時）。交渉期間は通常45日間だが、中日スポーツ（10月29日）によると、MLB機構はロックアウト中に期間を止める案を拒否しており、ロックアウトに入れば12月1日までに契約する必要があるとみられる。ESPNのジェフ・パッサン記者は佐藤輝明・平良海馬とともに11月上旬の申請を見込んでいた。',
-        en: 'He was posted on Nov. 2 ET, and the window closes at 5 p.m. ET on Dec. 16 (7 a.m. Dec. 17 Japan time). The window normally runs 45 days, but Chunichi Sports reported on October 29 that MLB rejected pausing it during a lockout, so a posted player would likely need to sign by December 1 if one begins. ESPN\u2019s Jeff Passan had expected him to be posted in early November along with Teruaki Sato and Kaima Taira.',
+        ja: '契約は決まり、ポスティングの交渉は終わった。次は2027年シーズンの開幕（3月25日予定）に向けた準備で、ロックアウトが長引けば開幕日に影響する。',
+        en: 'The deal is done and the posting window is over. Next is preparation for the 2027 opener (scheduled for March 25), which a long lockout could affect.',
       },
       marketValue: [
         {
@@ -372,6 +379,13 @@ export const NPB_PROSPECTS: NpbProspect[] = [
         { ja: 'ホワイトソックス', en: 'White Sox' },
       ],
       timeline: [
+        {
+          date: '2026-12-02',
+          ja: 'カブスが、伊藤大海との2028年の球団オプションを含む1年のメジャー契約を米国時間12月1日（日本時間2日）に正式発表した。2027年の年俸は700万ドル、2028年の球団オプションは1100万ドルで、破棄した場合のバイアウトは100万ドル（保証額は計800万ドル）。契約条件はMLB公式のフェインサンド記者の投稿に基づく（スポニチアネックス）。',
+          en: 'The Cubs officially announced a one-year major league deal with a 2028 club option for Hiromi Itoh on Dec. 1 ET (Dec. 2 Japan time): $7 million in 2027, an $11 million 2028 option and a $1 million buyout ($8 million guaranteed in all), per MLB.com\'s Mark Feinsand as relayed by Sponichi Annex.',
+          source: 'https://news.yahoo.co.jp/articles/9e9a9463735877859bf8e97aa0cae86152f4b261',
+          sourceName: 'スポニチアネックス（Yahoo!ニュース）',
+        },
         {
           date: '2026-11-21',
           ja: 'MLB公式のまとめによると、伊藤大海は米国時間11月20日にシカゴを訪れた（ESPNのロジャース記者・カスティーヨ記者）。カブスとホワイトソックスのどちらと会ったかは分かっていない。ホワイトソックスが関心を持つとBeisbolFR.comのフランシス・ロメロ記者が伝えている。',
@@ -521,16 +535,16 @@ export const NPB_PROSPECTS: NpbProspect[] = [
     },
     postingWatch: {
       level: 'expected',
-      asOf: '2026-11-21',
+      asOf: '2026-12-11',
       headline: {
-        ja: '西武が11月2日、ポスティングの申請をNPB経由で出したと発表し、MLB全球団に通知された。交渉は米東部時間11月2日午前8時（日本時間午後10時）に始まった（西スポWEB）。10月30日に容認を発表していた。代理人はボラス・コーポレーションと報じられている。',
-        en: 'Seibu announced on November 2 that it filed his posting through NPB and all MLB clubs were notified; talks began at 8 a.m. ET on Nov. 2 (10 p.m. Japan time), per Nishinippon Sports. Seibu had announced its approval on October 30. He is reported to be represented by the Boras Corporation.',
+        ja: 'ブルージェイズと5年総額8000万ドルで契約した（スポーツ報知）。3年目終了後にオプトアウトできる。西武が11月25日に発表した。ポスティングの譲渡金は約1387万5000ドル。',
+        en: 'He signed with the Blue Jays for five years and $80 million (Sports Hochi), with an opt-out after year three. Seibu announced it on Nov. 25. The release fee is about $13.875 million.',
       },
       route: 'posting',
-      steps: { approved: '2026-10-30', filed: '2026-11-02', talks: '2026-11-02', until: '2026-12-17' },
+      steps: { approved: '2026-10-30', filed: '2026-11-02', talks: '2026-11-02', until: '2026-12-17', signed: '2026-11-25' },
       window: {
-        ja: '西武は10月30日に容認を発表した。NPBの申請受付は11月1日に始まり12月15日まで。ESPNのジェフ・パッサン記者は11月上旬の申請を見込んでいた。交渉期間は通常45日間だが、中日スポーツ（10月29日）によると、MLB機構はロックアウト中に期間を止める案を拒否しており、ロックアウトに入れば12月1日までに契約する必要があるとみられる。',
-        en: 'Seibu announced its approval on October 30. NPB accepts filings from November 1 through December 15; ESPN\u2019s Jeff Passan had expected an early-November posting. The window normally runs 45 days, but Chunichi Sports reported on October 29 that MLB rejected pausing it during a lockout, so he would likely need to sign by December 1 if one begins.',
+        ja: '契約は決まり、ポスティングの交渉は終わった。次は2027年シーズンの開幕（3月25日予定）に向けた準備で、ロックアウトが長引けば開幕日に影響する。',
+        en: 'The deal is done and the posting window is over. Next is preparation for the 2027 opener (scheduled for March 25), which a long lockout could affect.',
       },
       marketValue: [
         {
@@ -565,6 +579,13 @@ export const NPB_PROSPECTS: NpbProspect[] = [
         { ja: 'ジャイアンツ', en: 'Giants' },
       ],
       timeline: [
+        {
+          date: '2026-11-25',
+          ja: '西武が、平良海馬がブルージェイズと契約合意したと発表した。スポーツ報知によると5年総額8000万ドルで、3年目終了後にオプトアウトできる。西武への譲渡金は約1387万5000ドル（約22億円）。',
+          en: 'Seibu announced that Kaima Taira reached a deal with the Blue Jays. Sports Hochi reports five years and $80 million with an opt-out after year three, and a release fee to Seibu of about $13.875 million (roughly 2.2 billion yen).',
+          source: 'https://news.yahoo.co.jp/articles/c13a9adcc88886807c99436d048b0d80341698ee',
+          sourceName: 'スポーツ報知（Yahoo!ニュース）',
+        },
         {
           date: '2026-11-19',
           ja: 'MLB公式の11月19日のまとめによると、ジョン・ヘイマン記者（NYポスト）は米国時間11月18日、メッツが平良とオンラインで面談する予定だと報じた。多くの球団は平良を先発として見ているという。',
@@ -711,18 +732,25 @@ export const NPB_PROSPECTS: NpbProspect[] = [
     },
     postingWatch: {
       level: 'expected',
-      asOf: '2026-11-12',
+      asOf: '2026-12-11',
       headline: {
-        ja: '西武が11月2日、髙橋光成が海外FA権の行使を表明したと発表した（西武球団・共同通信）。昨オフはポスティングでMLB3球団のオファーを受けながら残留しており、今オフもMLB移籍を模索すると日刊スポーツが報じている（MLB Trade Rumors経由）。国内球団への移籍も選択肢に入れると話しており、ソフトバンクの城島健司CBOは獲得調査を認めている。',
-        en: 'Seibu announced on November 2 that he has exercised his international free agent rights (Seibu club, Kyodo). He passed on MLB offers from three clubs in last winter\u2019s posting, and Nikkan Sports reports he is again exploring MLB (via MLB Trade Rumors). He says domestic clubs are also an option, and SoftBank CBO Kenji Jojima has confirmed the club has scouted him.',
+        ja: 'ダイヤモンドバックスと1年300万ドル（出来高つき）で契約した（Full-Count・12月2日）。海外FA権を行使して市場に出ていた。',
+        en: 'He signed with the Diamondbacks for one year and $3 million plus incentives (Full-Count, Dec. 2), after exercising his international free agent rights.',
       },
       route: 'intl-fa',
-      steps: { declared: '2026-11-02' },
+      steps: { declared: '2026-11-02', signed: '2026-12-02' },
       window: {
-        ja: '11月2日に権利の行使を表明済みで、移籍先はこれから。海外FAはポスティングと違い45日の交渉期限が無く、譲渡金も発生しないが、12月1日に労使協定が切れてロックアウトに入ればFA市場そのものが凍結される。',
-        en: 'He declared on November 2 and no destination is set yet. International free agency has no 45-day clock and no release fee, unlike a posting, but the market itself freezes if the CBA expires and the lockout starts on December 1.',
+        ja: '契約は決まった。次は2027年シーズンの開幕（3月25日予定）に向けた準備で、ロックアウトが長引けば開幕日に影響する。',
+        en: 'The deal is done. Next is preparation for the 2027 opener (scheduled for March 25), which a long lockout could affect.',
       },
       timeline: [
+        {
+          date: '2026-12-02',
+          ja: 'Full-Countは、髙橋光成がダイヤモンドバックスと1年300万ドル（出来高つき）で契約したと伝えた。ロックアウトが始まる前に契約が決まった日本人6選手の1人。',
+          en: 'Full-Count reports Kona Takahashi signed with the Diamondbacks for one year and $3 million plus incentives, one of six Japanese players who signed before the lockout began.',
+          source: 'https://full-count.jp/2026/12/02/post2053416/',
+          sourceName: 'Full-Count',
+        },
         {
           date: '2026-11-12',
           ja: '代理人のジョエル・ウルフ氏が、ラスベガスのGM会議（米国時間11月11日）で、複数のメジャー球団が関心を示していると明らかにした。今年メジャー球団と契約できる可能性は昨年より「ずっと高い」と話す一方、12月1日までに納得のいく契約が得られなければ日本球界に戻る可能性が高いと説明した（Full-Count）。具体的な球団名は挙がっていない。',

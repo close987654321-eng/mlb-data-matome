@@ -1,17 +1,31 @@
 {
   "season": 2026,
-  "asOf": "2026-11-21",
-  "checkedAt": "2026-11-23",
-  "status": "pending",
+  "asOf": "2026-12-11",
+  "checkedAt": "2026-12-11",
+  "status": "on",
   "headline": {
-    "ja": "現行の労使協定は日本時間12月2日午後1時59分（米東部時間12月1日午後11時59分）に切れる。新しい協定の交渉は、球団の年俸総額に上限を設けるサラリーキャップをめぐって平行線のままで、時事通信はMLB側によるロックアウトの実施が有力視されていると伝えている。",
-    "en": "The current collective bargaining agreement expires at 11:59 p.m. ET on Dec. 1 (1:59 p.m. Dec. 2 Japan time). Talks on a new deal remain deadlocked over a salary cap, and Jiji Press reports a lockout by MLB is widely expected."
+    "ja": "MLBは日本時間12月2日午後2時1分（米東部時間午前0時1分）にロックアウトに入った（CBS Sports）。契約とトレードは止まっている。12月10日に開かれた最初の交渉では経済項目に進展がなく（MLB公式）、次の交渉は12月17日の予定。",
+    "en": "MLB began the lockout at 2:01 p.m. Dec. 2 Japan time (12:01 a.m. ET), CBS Sports reports. Signings and trades are frozen. The first bargaining session on Dec. 10 produced no progress on economic issues (MLB.com); the next is scheduled for Dec. 17."
   },
   "deadlineNote": {
-    "ja": "現行の労使協定が切れる時刻（米東部時間12月1日午後11時59分）。新しい協定がなければ、球団経営者側はここからロックアウトに入れる。",
-    "en": "The current collective bargaining agreement expires (11:59 p.m. ET on Dec. 1). Without a new deal, owners can lock out the players from then."
+    "ja": "現行の労使協定が切れた時刻（米東部時間12月1日午後11時59分）。新しい協定は結ばれず、MLBはその直後にロックアウトに入った。",
+    "en": "The time the previous CBA expired (11:59 p.m. ET on Dec. 1). No new deal was reached and MLB began the lockout right after."
   },
   "timeline": [
+    {
+      "date": "2026-12-11",
+      "ja": "MLB公式によると、ロックアウト開始後で初めての交渉が米国時間12月10日にマンハッタンで開かれた。話し合われたのは苦情処理・処分・調査など経済以外の項目で、主要な経済項目に進展はなかった。選手会は、MLBが10月に出した「レギュラーシーズンを162試合から154試合に減らす案」と「ディビジョンシリーズを7戦制にする案」を正式に拒否した。次の交渉は12月17日の予定。",
+      "en": "MLB.com reports the first bargaining session since the lockout began was held in Manhattan on Dec. 10 ET. The sides covered non-economic issues such as grievances, discipline and investigations, with no progress on the major economic issues. The union formally rejected MLB's October proposals to cut the regular season from 162 to 154 games and to make the Division Series best-of-seven. The next session is scheduled for Dec. 17.",
+      "source": "https://www.mlb.com/news/mlb-mlbpa-meet-for-bargaining-session-dec-10-2026",
+      "sourceName": "MLB公式"
+    },
+    {
+      "date": "2026-12-02",
+      "ja": "CBS Sportsによると、MLBは米東部時間12月2日午前0時1分（日本時間同日午後2時1分）にロックアウトに入った。コミッショナーのマンフレッドがファン宛ての書簡と記者会見で発表した。オーナー側は年俸総額の上限（サラリーキャップ）と下限を求め、選手会は強く反対している。MLBは協定が切れる前に、ニューヨーク南部地区連邦地裁に選手会を提訴していた。",
+      "en": "CBS Sports reports MLB began the lockout at 12:01 a.m. ET on Dec. 2 (2:01 p.m. Japan time). Commissioner Rob Manfred announced it in a letter to fans and at a press conference. Owners are seeking a salary cap and floor, which the union strongly opposes. Before the CBA expired, MLB had sued the union in the U.S. District Court for the Southern District of New York.",
+      "source": "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/",
+      "sourceName": "CBS Sports"
+    },
     {
       "date": "2026-11-19",
       "ja": "Yahoo Sportsは米国時間11月18日、期限の2週間前の解説記事で、マイクル・ミンツ氏が「12月1日のロックアウトはほぼ確実で、期限前の合意は考えにくい」と書いたと伝えた。マンフレッド・コミッショナーは「サラリーキャップと下限を含まない合意をオーナーが承認するとは想像できない」と話した（AP）。選手会はキャップに反対している。",
@@ -136,10 +150,10 @@
         "ja": "FAの選手（鈴木誠也・今永昇太・菅野智之）",
         "en": "Free agents (Seiya Suzuki, Shota Imanaga, Tomoyuki Sugano)"
       },
-      "ja": "ロックアウトが始まると、球団はFA選手と契約できなくなる。それまでに契約がまとまらなければ、交渉はロックアウトが明けるまで止まる。",
-      "en": "Once a lockout begins, clubs cannot sign free agents. Anyone still unsigned waits until it ends.",
-      "source": "https://news.yahoo.co.jp/articles/d5744fa66ee45daa899b65a70fc678deab2c4218",
-      "sourceName": "スポーティングニュース日本版（Yahoo!ニュース）",
+      "ja": "菅野智之を除く鈴木誠也・今永昇太はロックアウト前に契約した。ロックアウトが続くあいだ、契約が決まっていない菅野智之はMLB球団と契約できない（Full-Count）。",
+      "en": "Seiya Suzuki and Shota Imanaga signed before the lockout. While it lasts, Tomoyuki Sugano, still unsigned, cannot sign with an MLB club (Full-Count).",
+      "source": "https://full-count.jp/2026/12/02/post2053416/",
+      "sourceName": "Full-Count",
       "href": "/stove-league"
     },
     {
@@ -147,10 +161,10 @@
         "ja": "ポスティングの選手（佐藤輝明・伊藤大海・平良海馬）",
         "en": "Posted players (Teruaki Sato, Hiromi Itoh, Kaima Taira)"
       },
-      "ja": "3人の通常の交渉期限は日本時間12月17日午前7時（米東部時間12月16日午後5時）。ただしMLB側はロックアウト中も45日間の交渉期間を止めない方針と報じられている。12月2日にロックアウトが始まれば、それより前に契約をまとめる必要が出てくる。",
-      "en": "Their normal deadline is 5 p.m. ET on Dec. 16 (7 a.m. Dec. 17 Japan time). But MLB is reported to have no plan to pause the 45-day windows during a lockout, so if one begins on Dec. 2 they would need to sign before then.",
-      "source": "https://news.yahoo.co.jp/articles/d5744fa66ee45daa899b65a70fc678deab2c4218",
-      "sourceName": "スポーティングニュース日本版（Yahoo!ニュース）",
+      "ja": "佐藤輝明（カブス）・伊藤大海（カブス）・平良海馬（ブルージェイズ）の3人は、ロックアウトが始まる前に契約した（Full-Count）。",
+      "en": "Teruaki Sato (Cubs), Hiromi Itoh (Cubs) and Kaima Taira (Blue Jays) all signed before the lockout began (Full-Count).",
+      "source": "https://full-count.jp/2026/12/02/post2053416/",
+      "sourceName": "Full-Count",
       "href": "/prospects"
     },
     {
@@ -158,10 +172,10 @@
         "ja": "海外FAの選手（髙橋光成）",
         "en": "International free agent (Kona Takahashi)"
       },
-      "ja": "海外FA権を使う選手には45日間の交渉期限がない。ただしロックアウトが始まれば、MLB球団と契約を結べなくなるのは同じ。",
-      "en": "A player using international free agency has no 45-day clock, but he also cannot sign with an MLB club once a lockout begins.",
-      "source": "https://news.yahoo.co.jp/articles/d5744fa66ee45daa899b65a70fc678deab2c4218",
-      "sourceName": "スポーティングニュース日本版（Yahoo!ニュース）",
+      "ja": "髙橋光成はダイヤモンドバックスと1年300万ドル（出来高つき）で契約した（Full-Count・12月2日）。",
+      "en": "Kona Takahashi signed with the Diamondbacks for one year and $3 million plus incentives (Full-Count, Dec. 2).",
+      "source": "https://full-count.jp/2026/12/02/post2053416/",
+      "sourceName": "Full-Count",
       "href": "/prospects/takahashi-kona"
     },
     {
