@@ -103,6 +103,8 @@ export default async function ProspectPage({
     if (step) return t(`prospects.step.${step}`);
     return q.postingWatch ? t(`prospects.watchLevel.${q.postingWatch.level}`) : null;
   };
+  // 契約した選手は、関心球団と相場の欄を「決まる前」の記録として出す（PostingWatch の settled）。
+  const signed = latestPostingStep(p) === 'signed';
 
   const all = await getAllThreads();
   const threads = npbThreadsOf(p, all);
@@ -228,8 +230,9 @@ export default async function ProspectPage({
           levelLabel={watchLabel(p)!}
           routeLabel={t(`prospects.route.${p.postingWatch.route === 'intl-fa' ? 'intlFa' : 'posting'}`)}
           windowLabel={t('prospects.watchWindow')}
-          suitorsLabel={t('prospects.watchSuitors')}
-          marketLabel={t('prospects.watchMarket')}
+          suitorsLabel={t(signed ? 'prospects.watchSuitorsBefore' : 'prospects.watchSuitors')}
+          marketLabel={t(signed ? 'prospects.watchMarketBefore' : 'prospects.watchMarket')}
+          settled={signed}
           timelineLabel={t('prospects.watchTimeline')}
           asOfLabel={t('prospects.statsAsOf', { date: p.postingWatch.asOf })}
         />

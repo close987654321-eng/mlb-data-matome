@@ -344,8 +344,10 @@ export default async function PlayerHubPage({
                 : ROUTE_LABEL[stove.route].ja
           }
           windowLabel={locale === 'en' ? 'What happens next' : 'これからの日程'}
-          suitorsLabel={t('prospects.watchSuitors')}
-          marketLabel={t('prospects.watchMarket')}
+          // 去就が決まった（契約・再契約・残留・引退）後は、関心球団と相場を「決まる前」の記録として出す。
+          suitorsLabel={t(stove.outcome ? 'prospects.watchSuitorsBefore' : 'prospects.watchSuitors')}
+          marketLabel={t(stove.outcome ? 'prospects.watchMarketBefore' : 'prospects.watchMarket')}
+          settled={Boolean(stove.outcome)}
           timelineLabel={t('prospects.watchTimeline')}
           asOfLabel={locale === 'en' ? `As of ${fmtDate(stove.asOf, true)}` : `${fmtDate(stove.asOf, false)}時点`}
           timelineLimit={2}

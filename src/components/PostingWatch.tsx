@@ -34,6 +34,7 @@ export default function PostingWatch({
   timelineLabel,
   asOfLabel,
   timelineLimit,
+  settled,
 }: {
   watch: WatchReport;
   en: boolean;
@@ -52,6 +53,12 @@ export default function PostingWatch({
    * 成績を見に来た人を押し下げていた（2026-10-29 のレビュー）ので、そこでは直近2件だけ開く。
    */
   timelineLimit?: number;
+  /**
+   * 去就が決まった（契約・残留など）。相場の欄は決まる前の予想なので、開いたまま並べると
+   * 見出しの実際の契約と食い違って読める（2026-12-11、カブスと契約した佐藤輝明に「想定される契約規模」が
+   * 残っていた）。決まった後は畳み、見出しは呼び出し側が「決まる前の予想」と渡す。報道の記録としては残す。
+   */
+  settled?: boolean;
 }) {
   const refYear = Number((watch.timeline[0]?.date ?? '').slice(0, 4)) || undefined;
   const open = timelineLimit ? watch.timeline.slice(0, timelineLimit) : watch.timeline;
@@ -71,6 +78,20 @@ export default function PostingWatch({
           {t.sourceName} <span aria-hidden className="ml-1">↗</span>
         </a>
       </div>
+    </li>
+  );
+  const marketItem = (m: NonNullable<WatchReport['marketValue']>[number]) => (
+    <li key={m.source}>
+      <p className="max-w-prose text-sm leading-relaxed text-ink-soft">{en ? m.en : m.ja}</p>
+      {/* 金額は必ず「誰が言ったか」とセットで出す＝編集部の予想に見せない。 */}
+      <a
+        href={m.source}
+        target="_blank"
+        rel="noopener noreferrer nofollow"
+        className="mt-1 inline-flex items-center text-xs text-ink-mute underline decoration-line underline-offset-2 transition-colors hover:text-ink"
+      >
+        {m.sourceName} <span aria-hidden className="ml-1">↗</span>
+      </a>
     </li>
   );
   return (
@@ -133,25 +154,21 @@ export default function PostingWatch({
 
         {watch.marketValue?.length ? (
           <div className="mt-4 border-t border-line/70 pt-4">
-            <p className="text-xs text-ink-soft">{marketLabel}</p>
-            <ul className="mt-2 space-y-3">
-              {watch.marketValue.map((m) => (
-                <li key={m.source}>
-                  <p className="max-w-prose text-sm leading-relaxed text-ink-soft">
-                    {en ? m.en : m.ja}
-                  </p>
-                  {/* 金額は必ず「誰が言ったか」とセットで出す＝編集部の予想に見せない。 */}
-                  <a
-                    href={m.source}
-                    target="_blank"
-                    rel="noopener noreferrer nofollow"
-                    className="mt-1 inline-flex items-center text-xs text-ink-mute underline decoration-line underline-offset-2 transition-colors hover:text-ink"
-                  >
-                    {m.sourceName} <span aria-hidden className="ml-1">↗</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
+            {settled ? (
+              <details className="group">
+                <summary className="inline-flex min-h-[44px] cursor-pointer list-none items-center text-xs text-ink-soft hover:text-ink [&::-webkit-details-marker]:hidden">
+                  {marketLabel}
+                  {en ? ` (${watch.marketValue.length})` : `（${watch.marketValue.length}件）`}
+                  <span aria-hidden className="ml-1 transition-transform group-open:rotate-90">›</span>
+                </summary>
+                <ul className="mt-2 space-y-3">{watch.marketValue.map(marketItem)}</ul>
+              </details>
+            ) : (
+              <>
+                <p className="text-xs text-ink-soft">{marketLabel}</p>
+                <ul className="mt-2 space-y-3">{watch.marketValue.map(marketItem)}</ul>
+              </>
+            )}
           </div>
         ) : null}
 
