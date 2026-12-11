@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
 import { getAllThreads } from '@/lib/data';
-import { getNpbProspect, npbThreadsOf, NPB_PROSPECTS, prospectRelated } from '@/lib/npbPlayers';
+import { getNpbProspect, latestPostingStep, npbThreadsOf, NPB_PROSPECTS, prospectRelated } from '@/lib/npbPlayers';
 import { getPlayer } from '@/lib/players';
 import { getNpbStats, headlineStats, topRanks, prospectLede } from '@/lib/npbStats';
 import { buildFeed, feedKey } from '@/lib/feed';
@@ -97,6 +97,12 @@ export default async function ProspectPage({
   if (!p) notFound();
   const t = await getTranslations();
   const en = locale === 'en';
+  // 札は手続きの段階を優先する（契約・交渉中の選手に「今オフ申請が有力」を残さない＝ハブと同じ決まり）。
+  const watchLabel = (q: typeof p): string | null => {
+    const step = latestPostingStep(q);
+    if (step) return t(`prospects.step.${step}`);
+    return q.postingWatch ? t(`prospects.watchLevel.${q.postingWatch.level}`) : null;
+  };
 
   const all = await getAllThreads();
   const threads = npbThreadsOf(p, all);
@@ -219,7 +225,7 @@ export default async function ProspectPage({
           watch={p.postingWatch}
           en={en}
           heading={p.postingWatch.route === 'intl-fa' ? t('prospects.faWatchTitle') : t('prospects.watchTitle')}
-          levelLabel={t(`prospects.watchLevel.${p.postingWatch.level}`)}
+          levelLabel={watchLabel(p)!}
           routeLabel={t(`prospects.route.${p.postingWatch.route === 'intl-fa' ? 'intlFa' : 'posting'}`)}
           windowLabel={t('prospects.watchWindow')}
           suitorsLabel={t('prospects.watchSuitors')}
@@ -385,10 +391,8 @@ export default async function ProspectPage({
               className="inline-flex min-h-[40px] items-center gap-2 rounded-[2px] border border-line px-3.5 text-sm text-ink-soft transition-colors hover:border-ink hover:text-ink"
             >
               {en ? rp.nameEn : rp.nameJa}
-              {rp.postingWatch?.level === 'expected' && (
-                <span className="text-[11px] text-ink-mute">
-                  {t('prospects.watchLevel.expected')}
-                </span>
+              {(latestPostingStep(rp) || rp.postingWatch?.level === 'expected') && (
+                <span className="text-[11px] text-ink-mute">{watchLabel(rp)}</span>
               )}
             </Link>
           ))}

@@ -1293,6 +1293,20 @@ export function prospectRelated(self: NpbProspect): NpbProspect[] {
   return NPB_PROSPECTS.filter((p) => p.slug !== self.slug).sort((a, b) => score(b) - score(a));
 }
 
+/** postingWatch.steps の段階の名前（文言は messages の prospects.step.*）。 */
+export type PostingStep = 'signed' | 'talks' | 'filed' | 'approved' | 'declared';
+
+/**
+ * 手続きのいちばん進んだ段階（契約＞交渉開始＞申請＞容認＞権利行使の表明）。無ければ null。
+ * 札はこれを優先して出す＝`level`（expected＝「今オフ申請が有力」）は手続きが動く前の見立てで、
+ * 契約した選手にまで残ると現在地と食い違う（2026-12-11、カブスと契約した佐藤輝明のページに残っていた）。
+ */
+export function latestPostingStep(p: NpbProspect): PostingStep | null {
+  const st = p.postingWatch?.steps;
+  if (!st) return null;
+  return (['signed', 'talks', 'filed', 'approved', 'declared'] as const).find((k) => st[k]) ?? null;
+}
+
 /**
  * 今オフ動く可能性が報じられている選手（expected → rumored の順）。
  * /prospects ハブの比較表と meta 文言が使う。「今オフ誰が出るのか」に名簿全体ではなくこの並びで答える。

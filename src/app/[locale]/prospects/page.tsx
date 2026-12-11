@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { setRequestLocale, getTranslations } from 'next-intl/server';
-import { NPB_PROSPECTS, prospectsOnTheMove } from '@/lib/npbPlayers';
+import { latestPostingStep, NPB_PROSPECTS, prospectsOnTheMove } from '@/lib/npbPlayers';
 import { getNpbStats } from '@/lib/npbStats';
 import { POSTING_FACTS, POSTING_SOURCE, postingFactText } from '@/lib/postingSystem';
 import { getStoveLeague, stoveActive } from '@/lib/stoveLeague';
@@ -25,13 +25,6 @@ export function generateStaticParams() {
 async function offseason(): Promise<number | null> {
   const stove = await getStoveLeague();
   return stove && stoveActive(stove) ? stove.season : null;
-}
-
-/** 手続きのいちばん進んだ段階（契約＞交渉開始＞申請＞容認＞権利行使の表明）。無ければ null。 */
-function latestStep(p: (typeof NPB_PROSPECTS)[number]): 'signed' | 'talks' | 'filed' | 'approved' | 'declared' | null {
-  const st = p.postingWatch?.steps;
-  if (!st) return null;
-  return (['signed', 'talks', 'filed', 'approved', 'declared'] as const).find((k) => st[k]) ?? null;
 }
 
 export async function generateMetadata({
@@ -235,10 +228,10 @@ export default async function ProspectsPage({
                   {/* 今オフ動く選手だけ一覧で立てる＝「誰が今年出るのか」をハブの時点で答える
                       （オフの検索意図はまず名簿ではなく“今年の顔ぶれ”）。ポスティングと海外FAは
                       道筋が違うので同じ看板にせず、海外FA権の保持者はその語で立てる。 */}
-                  {latestStep(p) ? (
+                  {latestPostingStep(p) ? (
                     // 手続きが進んだ選手は、いまの段階を出す（申請済みの選手に「申請が有力」を残さない）。
                     <span className="ml-2 inline-flex items-center border border-ink px-1.5 py-0.5 text-[11px] font-semibold text-ink">
-                      {t(`prospects.step.${latestStep(p)!}`)}
+                      {t(`prospects.step.${latestPostingStep(p)!}`)}
                     </span>
                   ) : p.postingWatch?.level === 'expected' ? (
                     <span className="ml-2 inline-flex items-center border border-line px-1.5 py-0.5 text-[11px] text-ink">
