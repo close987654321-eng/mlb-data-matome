@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11 03:57",
+ "asOf": "2026-12-11 20:09",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -2533,6 +2533,11 @@
    "pos": "P",
    "big": false
   },
+  "809004": {
+   "nameEn": "Jyun-Yue Tseng",
+   "pos": "P",
+   "big": false
+  },
   "812559": {
    "nameEn": "Josiah Romeo",
    "pos": "P",
@@ -2965,6 +2970,18 @@
    "toTeamId": 144,
    "minor": true,
    "desc": "Atlanta Braves signed free agent RHP Jose Galarraga to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952446",
+   "kind": "signing",
+   "date": "2026-12-10",
+   "playerId": 809004,
+   "nameEn": "Jyun-Yue Tseng",
+   "fromTeamId": null,
+   "toTeamId": 121,
+   "minor": true,
+   "desc": "New York Mets signed free agent RHP Jyun-Yue Tseng to a minor league contract.",
    "tier": 1
   },
   {
