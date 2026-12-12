@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-11 20:09",
+ "asOf": "2026-12-12 15:09",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -2583,6 +2583,11 @@
    "pos": "P",
    "big": false
   },
+  "825169": {
+   "nameEn": "Ruddy Perez",
+   "pos": "P",
+   "big": false
+  },
   "825440": {
    "nameEn": "Steven Lugo",
    "pos": "SS",
@@ -2636,6 +2641,11 @@
   "833248": {
    "nameEn": "Eury Saldana",
    "pos": "P",
+   "big": false
+  },
+  "834325": {
+   "nameEn": "Jeremi Raymond",
+   "pos": "X",
    "big": false
   },
   "836167": {
@@ -2957,9 +2967,31 @@
    "nameEn": "Andripher Vizcaino",
    "pos": "OF",
    "big": false
+  },
+  "845395": {
+   "nameEn": "Anthony Calderon",
+   "pos": "C",
+   "big": false
+  },
+  "845396": {
+   "nameEn": "Abner Pagua",
+   "pos": "P",
+   "big": false
   }
  },
  "moves": [
+  {
+   "id": "952496",
+   "kind": "signing",
+   "date": "2026-12-11",
+   "playerId": 834325,
+   "nameEn": "Jeremi Raymond",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "minor": true,
+   "desc": "Atlanta Braves signed free agent Jeremi Raymond to a minor league contract.",
+   "tier": 1
+  },
   {
    "id": "952415",
    "kind": "signing",
@@ -2985,6 +3017,30 @@
    "tier": 1
   },
   {
+   "id": "952509",
+   "kind": "signing",
+   "date": "2026-12-10",
+   "playerId": 825169,
+   "nameEn": "Ruddy Perez",
+   "fromTeamId": null,
+   "toTeamId": 121,
+   "minor": true,
+   "desc": "New York Mets signed free agent Ruddy Perez to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952511",
+   "kind": "signing",
+   "date": "2026-12-10",
+   "playerId": 845396,
+   "nameEn": "Abner Pagua",
+   "fromTeamId": null,
+   "toTeamId": 121,
+   "minor": true,
+   "desc": "New York Mets signed free agent RHP Abner Pagua to a minor league contract.",
+   "tier": 1
+  },
+  {
    "id": "952404",
    "kind": "signing",
    "date": "2026-12-09",
@@ -3006,6 +3062,18 @@
    "toTeamId": 136,
    "minor": true,
    "desc": "Seattle Mariners signed free agent OF Sammy Siani to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952490",
+   "kind": "signing",
+   "date": "2026-12-09",
+   "playerId": 845395,
+   "nameEn": "Anthony Calderon",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "minor": true,
+   "desc": "Atlanta Braves signed free agent C Anthony Calderon to a minor league contract.",
    "tier": 1
   },
   {
