@@ -1222,7 +1222,7 @@ export const FIGHTERS: Fighter[] = [
     voiceScope: 'global',
     accoladeJa:
       '元統一世界ヘビー級王者「ジプシー・キング」（2024年にウシクへ連敗し無敗記録が途絶える。2026年に現役復帰）',
-    record: { wins: 36, losses: 2, draws: 1, kos: 25, asOf: '2026-07-24' },
+    record: { wins: 36, losses: 3, draws: 1, kos: 25, asOf: '2026-12-11' },
     headlineStats: [
       // デビューから2024-05-18ウシク戦初黒星まで無敗（34勝1分）。Wikipedia戦績表で裏取り
       { value: '35戦無敗', labelJa: 'デビューから2024年5月のウシク戦初黒星まで（34勝1分）' },
@@ -1232,6 +1232,14 @@ export const FIGHTERS: Fighter[] = [
       'https://en.wikipedia.org/wiki/Tyson_Fury',
     ],
     fights: [
+      {
+        date: '2026-12-11',
+        opponentJa: 'アンソニー・ジョシュア',
+        opponentEn: 'Anthony Joshua',
+        venueJa: 'カーディフ（英・プリンシパリティ・スタジアム）',
+        resultJa: '12回判定負け（多数決114-114、112-116、112-116）',
+        noteJa: '空位のWBAヘビー級王座決定戦。Netflix中継の「英国対決」',
+      },
       {
         date: '2026-07-24',
         opponentJa: 'マリウシュ・ヴァフ',
@@ -1417,16 +1425,24 @@ export const FIGHTERS: Fighter[] = [
     sport: 'boxing',
     voiceScope: 'global',
     accoladeJa: '元IBF・WBA(Super)・WBO統一世界ヘビー級王者、2012年ロンドン五輪スーパーヘビー級金メダリスト',
-    record: { wins: 30, losses: 4, draws: 0, kos: 27, asOf: '2026-07-25' },
+    record: { wins: 31, losses: 4, draws: 0, kos: 27, asOf: '2026-12-11' },
     headlineStats: [
       { value: '金メダル', labelJa: '2012年ロンドン五輪スーパーヘビー級（アマチュア最高峰の実績）' },
-      { value: 'KO率90%', labelJa: '通算30勝のうちKO/TKO決着27（約90%）' },
+      { value: 'KO率87%', labelJa: '通算31勝のうちKO/TKO決着27（約87%）' },
     ],
     sameAs: [
       'https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%82%BD%E3%83%8B%E3%83%BC%E3%83%BB%E3%82%B8%E3%83%A7%E3%82%B7%E3%83%A5%E3%82%A2',
       'https://en.wikipedia.org/wiki/Anthony_Joshua',
     ],
     fights: [
+      {
+        date: '2026-12-11',
+        opponentJa: 'タイソン・フューリー',
+        opponentEn: 'Tyson Fury',
+        venueJa: 'カーディフ（英・プリンシパリティ・スタジアム）',
+        resultJa: '12回判定勝ち（多数決116-112、116-112、114-114）',
+        noteJa: '空位のWBAヘビー級王座決定戦。自身3度目の世界王座戴冠。Netflix中継の「英国対決」',
+      },
       {
         date: '2026-07-25',
         opponentJa: 'クリスティアン・プレンガ',
