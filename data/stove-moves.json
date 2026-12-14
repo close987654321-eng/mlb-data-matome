@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14 14:53",
+ "asOf": "2026-12-15 06:08",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -1763,6 +1763,11 @@
    "pos": "P",
    "big": false
   },
+  "680573": {
+   "nameEn": "Simeon Woods Richardson",
+   "pos": "P",
+   "big": false
+  },
   "680686": {
    "nameEn": "Josiah Gray",
    "pos": "P",
@@ -2183,6 +2188,11 @@
    "pos": "LF",
    "big": false
   },
+  "689520": {
+   "nameEn": "Cody Laweryson",
+   "pos": "P",
+   "big": false
+  },
   "690291": {
    "nameEn": "Jace Jung",
    "pos": "3B",
@@ -2240,6 +2250,11 @@
   },
   "691769": {
    "nameEn": "Philip Abner",
+   "pos": "P",
+   "big": false
+  },
+  "691828": {
+   "nameEn": "Sem Robberse",
    "pos": "P",
    "big": false
   },
@@ -2991,6 +3006,18 @@
  },
  "moves": [
   {
+   "id": "952701",
+   "kind": "signing",
+   "date": "2026-12-14",
+   "playerId": 689520,
+   "nameEn": "Cody Laweryson",
+   "fromTeamId": null,
+   "toTeamId": 158,
+   "minor": true,
+   "desc": "Milwaukee Brewers signed free agent RHP Cody Laweryson to a minor league contract and invited him to spring training.",
+   "tier": 1
+  },
+  {
    "id": "trade-952585",
    "kind": "trade",
    "date": "2026-12-13",
@@ -3073,6 +3100,30 @@
    "toTeamId": 121,
    "minor": true,
    "desc": "New York Mets signed free agent RHP Abner Pagua to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952694",
+   "kind": "signing",
+   "date": "2026-12-10",
+   "playerId": 680573,
+   "nameEn": "Simeon Woods Richardson",
+   "fromTeamId": null,
+   "toTeamId": 158,
+   "minor": true,
+   "desc": "Milwaukee Brewers signed free agent RHP Simeon Woods Richardson to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952697",
+   "kind": "signing",
+   "date": "2026-12-10",
+   "playerId": 691828,
+   "nameEn": "Sem Robberse",
+   "fromTeamId": null,
+   "toTeamId": 158,
+   "minor": true,
+   "desc": "Milwaukee Brewers signed free agent RHP Sem Robberse to a minor league contract.",
    "tier": 1
   },
   {
