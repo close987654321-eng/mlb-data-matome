@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12 15:09",
+ "asOf": "2026-12-14 14:53",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -2568,6 +2568,11 @@
    "pos": "P",
    "big": false
   },
+  "821620": {
+   "nameEn": "Evan Estevez",
+   "pos": "RF",
+   "big": false
+  },
   "821689": {
    "nameEn": "Francisco Espinoza",
    "pos": "C",
@@ -2630,6 +2635,11 @@
   },
   "832560": {
    "nameEn": "Ben Moore",
+   "pos": "P",
+   "big": false
+  },
+  "833067": {
+   "nameEn": "Jose Trevizo",
    "pos": "P",
    "big": false
   },
@@ -2980,6 +2990,31 @@
   }
  },
  "moves": [
+  {
+   "id": "trade-952585",
+   "kind": "trade",
+   "date": "2026-12-13",
+   "desc": "San Francisco Giants traded RF Evan Estevez and RHP Jose Trevizo to New York Yankees for cash.",
+   "players": [
+    {
+     "id": 821620,
+     "nameEn": "Evan Estevez",
+     "fromTeamId": 137,
+     "toTeamId": 147
+    },
+    {
+     "id": 833067,
+     "nameEn": "Jose Trevizo",
+     "fromTeamId": 137,
+     "toTeamId": 147
+    }
+   ],
+   "teamIds": [
+    137,
+    147
+   ],
+   "tier": 1
+  },
   {
    "id": "952496",
    "kind": "signing",
