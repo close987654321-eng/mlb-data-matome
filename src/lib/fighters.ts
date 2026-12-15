@@ -1887,15 +1887,24 @@ export const FIGHTERS: Fighter[] = [
     sport: 'mma',
     voiceScope: 'global',
     accoladeJa: '元UFCライトヘビー級王者（2度戴冠）・元GLORY 2階級王者。2026年からヘビー級',
-    record: { wins: 13, losses: 4, draws: 0, kos: 11, asOf: '2026-06-14' },
+    record: { wins: 14, losses: 4, draws: 0, kos: 12, asOf: '2026-12-13' },
     headlineStats: [
-      { value: '11/13', labelJa: 'KO/TKO決着の勝利（通算13勝中）' },
+      { value: '12/14', labelJa: 'KO/TKO決着の勝利（通算14勝中）' },
+      { value: '3階級目', labelJa: 'ミドル級・ライトヘビー級に続く3階級目でのKO勝利（UFC史上5人目）' },
     ],
     sameAs: [
       'https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AC%E3%83%83%E3%82%AF%E3%82%B9%E3%83%BB%E3%83%9A%E3%83%AC%E3%82%A4%E3%83%A9',
       'https://en.wikipedia.org/wiki/Alex_Pereira',
     ],
     fights: [
+      {
+        date: '2026-12-13',
+        opponentJa: 'セルゲイ・パブロビッチ',
+        opponentEn: 'Sergei Pavlovich',
+        venueJa: 'ラスベガス（UFC 335・T-モバイル・アリーナ）',
+        resultJa: '2回KO勝ち',
+        noteJa: 'ヘビー級2戦目。3階級目でのKO勝利はUFC史上5人目。前戦（ガーヌ戦）黒星からの巻き返し',
+      },
       {
         date: '2026-06-14',
         opponentJa: 'シリル・ガーヌ',
