@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-15 06:08",
+ "asOf": "2026-12-16 06:07",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -2593,6 +2593,11 @@
    "pos": "C",
    "big": false
   },
+  "822206": {
+   "nameEn": "Breizhlander Aristigueta",
+   "pos": "SS",
+   "big": false
+  },
   "824558": {
    "nameEn": "Alex Conover",
    "pos": "OF",
@@ -3040,6 +3045,18 @@
     137,
     147
    ],
+   "tier": 1
+  },
+  {
+   "id": "952714",
+   "kind": "signing",
+   "date": "2026-12-12",
+   "playerId": 822206,
+   "nameEn": "Breizhlander Aristigueta",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "minor": true,
+   "desc": "Atlanta Braves signed free agent SS Breizhlander Aristigueta to a minor league contract.",
    "tier": 1
   },
   {
