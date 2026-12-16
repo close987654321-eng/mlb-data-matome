@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16 08:49",
+ "asOf": "2026-12-16 20:55",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -468,6 +468,11 @@
    "pos": "P",
    "big": false
   },
+  "621366": {
+   "nameEn": "Ryan Borucki",
+   "pos": "P",
+   "big": false
+  },
   "621368": {
    "nameEn": "Taylor Hearn",
    "pos": "P",
@@ -881,6 +886,11 @@
   "656976": {
    "nameEn": "Pavin Smith",
    "pos": "1B",
+   "big": false
+  },
+  "657022": {
+   "nameEn": "Trey Supak",
+   "pos": "P",
    "big": false
   },
   "657041": {
@@ -1458,6 +1468,11 @@
    "pos": "P",
    "big": false
   },
+  "670232": {
+   "nameEn": "Ramón Rodríguez",
+   "pos": "C",
+   "big": false
+  },
   "670242": {
    "nameEn": "Matt Wallner",
    "pos": "RF",
@@ -1803,6 +1818,11 @@
    "pos": "P",
    "big": false
   },
+  "679712": {
+   "nameEn": "Lael Lockhart",
+   "pos": "P",
+   "big": false
+  },
   "680573": {
    "nameEn": "Simeon Woods Richardson",
    "pos": "P",
@@ -1973,6 +1993,11 @@
    "pos": "P",
    "big": false
   },
+  "682260": {
+   "nameEn": "Brian Metoyer",
+   "pos": "P",
+   "big": false
+  },
   "682624": {
    "nameEn": "Sandy Gaston",
    "pos": "P",
@@ -2096,6 +2121,11 @@
   "684007": {
    "nameEn": "Shota Imanaga",
    "pos": "P",
+   "big": false
+  },
+  "684081": {
+   "nameEn": "Erick Brito",
+   "pos": "SS",
    "big": false
   },
   "684128": {
@@ -2348,6 +2378,11 @@
    "pos": "OF",
    "big": false
   },
+  "691385": {
+   "nameEn": "Ronald Rosario",
+   "pos": "C",
+   "big": false
+  },
   "691410": {
    "nameEn": "Jose Devers",
    "pos": "SS",
@@ -2415,6 +2450,11 @@
   },
   "692401": {
    "nameEn": "Gerardo Salas",
+   "pos": "P",
+   "big": false
+  },
+  "692404": {
+   "nameEn": "Darlin Saladin",
    "pos": "P",
    "big": false
   },
@@ -2505,6 +2545,11 @@
   },
   "694885": {
    "nameEn": "Ryan Murphy",
+   "pos": "P",
+   "big": false
+  },
+  "695247": {
+   "nameEn": "Jagger Haynes",
    "pos": "P",
    "big": false
   },
@@ -3394,6 +3439,42 @@
    "tier": 1
   },
   {
+   "id": "952802",
+   "kind": "signing",
+   "date": "2026-12-11",
+   "playerId": 682260,
+   "nameEn": "Brian Metoyer",
+   "fromTeamId": null,
+   "toTeamId": 143,
+   "minor": true,
+   "desc": "Philadelphia Phillies signed free agent RHP Brian Metoyer to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952807",
+   "kind": "signing",
+   "date": "2026-12-11",
+   "playerId": 621366,
+   "nameEn": "Ryan Borucki",
+   "fromTeamId": null,
+   "toTeamId": 139,
+   "minor": true,
+   "desc": "Tampa Bay Rays signed free agent LHP Ryan Borucki to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952809",
+   "kind": "signing",
+   "date": "2026-12-11",
+   "playerId": 695247,
+   "nameEn": "Jagger Haynes",
+   "fromTeamId": null,
+   "toTeamId": 139,
+   "minor": true,
+   "desc": "Tampa Bay Rays signed free agent LHP Jagger Haynes to a minor league contract.",
+   "tier": 1
+  },
+  {
    "id": "952415",
    "kind": "signing",
    "date": "2026-12-10",
@@ -3595,6 +3676,78 @@
    "toTeamId": 147,
    "minor": true,
    "desc": "New York Yankees signed free agent OF Luis Durango to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952795",
+   "kind": "signing",
+   "date": "2026-12-10",
+   "playerId": 670232,
+   "nameEn": "Ramón Rodríguez",
+   "fromTeamId": null,
+   "toTeamId": 147,
+   "minor": true,
+   "desc": "New York Yankees signed free agent C Ramón Rodríguez to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952797",
+   "kind": "signing",
+   "date": "2026-12-10",
+   "playerId": 691385,
+   "nameEn": "Ronald Rosario",
+   "fromTeamId": null,
+   "toTeamId": 147,
+   "minor": true,
+   "desc": "New York Yankees signed free agent C Ronald Rosario to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952800",
+   "kind": "signing",
+   "date": "2026-12-10",
+   "playerId": 684081,
+   "nameEn": "Erick Brito",
+   "fromTeamId": null,
+   "toTeamId": 143,
+   "minor": true,
+   "desc": "Philadelphia Phillies signed free agent SS Erick Brito to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952804",
+   "kind": "signing",
+   "date": "2026-12-10",
+   "playerId": 692404,
+   "nameEn": "Darlin Saladin",
+   "fromTeamId": null,
+   "toTeamId": 143,
+   "minor": true,
+   "desc": "Philadelphia Phillies signed free agent RHP Darlin Saladin to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952811",
+   "kind": "signing",
+   "date": "2026-12-10",
+   "playerId": 679712,
+   "nameEn": "Lael Lockhart",
+   "fromTeamId": null,
+   "toTeamId": 140,
+   "minor": true,
+   "desc": "Texas Rangers signed free agent LHP Lael Lockhart to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952813",
+   "kind": "signing",
+   "date": "2026-12-10",
+   "playerId": 657022,
+   "nameEn": "Trey Supak",
+   "fromTeamId": null,
+   "toTeamId": 140,
+   "minor": true,
+   "desc": "Texas Rangers signed free agent RHP Trey Supak to a minor league contract.",
    "tier": 1
   },
   {
