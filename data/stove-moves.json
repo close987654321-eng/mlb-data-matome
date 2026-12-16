@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16 20:55",
+ "asOf": "2026-12-17 06:23",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -1913,6 +1913,11 @@
    "pos": "1B",
    "big": false
   },
+  "681400": {
+   "nameEn": "Danny Serretti",
+   "pos": "3B",
+   "big": false
+  },
   "681402": {
    "nameEn": "Gus Varland",
    "pos": "P",
@@ -2130,6 +2135,11 @@
   },
   "684128": {
    "nameEn": "Reidis Sena",
+   "pos": "P",
+   "big": false
+  },
+  "684949": {
+   "nameEn": "Zac Leigh",
    "pos": "P",
    "big": false
   },
@@ -2420,6 +2430,11 @@
   },
   "691907": {
    "nameEn": "Tsung-Che Cheng",
+   "pos": "SS",
+   "big": false
+  },
+  "691922": {
+   "nameEn": "Javier Rivas",
    "pos": "SS",
    "big": false
   },
@@ -3182,6 +3197,11 @@
    "nameEn": "Abner Pagua",
    "pos": "P",
    "big": false
+  },
+  "845426": {
+   "nameEn": "Cheng-Hao Wu",
+   "pos": "P",
+   "big": false
   }
  },
  "moves": [
@@ -3472,6 +3492,50 @@
    "toTeamId": 139,
    "minor": true,
    "desc": "Tampa Bay Rays signed free agent LHP Jagger Haynes to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "trade-952862",
+   "kind": "trade",
+   "date": "2026-12-11",
+   "desc": "Arizona Diamondbacks traded 3B Danny Serretti to Boston Red Sox.",
+   "players": [
+    {
+     "id": 681400,
+     "nameEn": "Danny Serretti",
+     "fromTeamId": 109,
+     "toTeamId": 111
+    }
+   ],
+   "teamIds": [
+    109,
+    111
+   ],
+   "tier": 1
+  },
+  {
+   "id": "trade-952863",
+   "kind": "trade",
+   "date": "2026-12-11",
+   "desc": "Chicago Cubs traded RHP Zac Leigh to Pittsburgh Pirates for SS Javier Rivas.",
+   "players": [
+    {
+     "id": 684949,
+     "nameEn": "Zac Leigh",
+     "fromTeamId": 112,
+     "toTeamId": 134
+    },
+    {
+     "id": 691922,
+     "nameEn": "Javier Rivas",
+     "fromTeamId": 134,
+     "toTeamId": 112
+    }
+   ],
+   "teamIds": [
+    112,
+    134
+   ],
    "tier": 1
   },
   {
@@ -8520,6 +8584,18 @@
    "toTeamId": 158,
    "minor": true,
    "desc": "Milwaukee Brewers signed free agent LHP Luis Moncion to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952873",
+   "kind": "signing",
+   "date": "2026-11-17",
+   "playerId": 845426,
+   "nameEn": "Cheng-Hao Wu",
+   "fromTeamId": null,
+   "toTeamId": 141,
+   "minor": true,
+   "desc": "Toronto Blue Jays signed free agent LHP Cheng-Hao Wu to a minor league contract.",
    "tier": 1
   },
   {
