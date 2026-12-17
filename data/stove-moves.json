@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-17 06:23",
+ "asOf": "2026-12-18 07:28",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -1343,6 +1343,11 @@
    "pos": "P",
    "big": false
   },
+  "669193": {
+   "nameEn": "Jack Little",
+   "pos": "P",
+   "big": false
+  },
   "669211": {
    "nameEn": "Keegan Akin",
    "pos": "P",
@@ -1823,6 +1828,11 @@
    "pos": "P",
    "big": false
   },
+  "680572": {
+   "nameEn": "Adam Kloffenstein",
+   "pos": "P",
+   "big": false
+  },
   "680573": {
    "nameEn": "Simeon Woods Richardson",
    "pos": "P",
@@ -2098,6 +2108,11 @@
    "pos": "CF",
    "big": false
   },
+  "683490": {
+   "nameEn": "J.J. D'Orazio",
+   "pos": "C",
+   "big": false
+  },
   "683522": {
    "nameEn": "Michael Arias",
    "pos": "P",
@@ -2221,6 +2236,11 @@
   "686796": {
    "nameEn": "Blake Walston",
    "pos": "P",
+   "big": false
+  },
+  "686823": {
+   "nameEn": "Will Brennan",
+   "pos": "LF",
    "big": false
   },
   "686844": {
@@ -2863,6 +2883,11 @@
    "pos": "P",
    "big": false
   },
+  "833361": {
+   "nameEn": "Diego Cruz",
+   "pos": "P",
+   "big": false
+  },
   "834325": {
    "nameEn": "Jeremi Raymond",
    "pos": "X",
@@ -3202,9 +3227,50 @@
    "nameEn": "Cheng-Hao Wu",
    "pos": "P",
    "big": false
+  },
+  "845429": {
+   "nameEn": "Frandy Almonte",
+   "pos": "P",
+   "big": false
   }
  },
  "moves": [
+  {
+   "id": "952936",
+   "kind": "signing",
+   "date": "2026-12-17",
+   "playerId": 833361,
+   "nameEn": "Diego Cruz",
+   "fromTeamId": null,
+   "toTeamId": 110,
+   "minor": true,
+   "desc": "Baltimore Orioles signed free agent LHP Diego Cruz to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952939",
+   "kind": "signing",
+   "date": "2026-12-17",
+   "playerId": 845429,
+   "nameEn": "Frandy Almonte",
+   "fromTeamId": null,
+   "toTeamId": 113,
+   "minor": true,
+   "desc": "Cincinnati Reds signed free agent RHP Frandy Almonte to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952927",
+   "kind": "signing",
+   "date": "2026-12-16",
+   "playerId": 686823,
+   "nameEn": "Will Brennan",
+   "fromTeamId": null,
+   "toTeamId": 113,
+   "minor": true,
+   "desc": "Cincinnati Reds signed free agent LF Will Brennan to a minor league contract.",
+   "tier": 1
+  },
   {
    "id": "952735",
    "kind": "signing",
@@ -3227,6 +3293,18 @@
    "toTeamId": 112,
    "minor": true,
    "desc": "Chicago Cubs signed free agent C Matt O'Neill to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952923",
+   "kind": "signing",
+   "date": "2026-12-15",
+   "playerId": 683490,
+   "nameEn": "J.J. D'Orazio",
+   "fromTeamId": null,
+   "toTeamId": 144,
+   "minor": true,
+   "desc": "Atlanta Braves signed free agent C J.J. D'Orazio to a minor league contract.",
    "tier": 1
   },
   {
@@ -3266,6 +3344,18 @@
    "tier": 1
   },
   {
+   "id": "952929",
+   "kind": "signing",
+   "date": "2026-12-14",
+   "playerId": 680572,
+   "nameEn": "Adam Kloffenstein",
+   "fromTeamId": null,
+   "toTeamId": 115,
+   "minor": true,
+   "desc": "Colorado Rockies signed free agent RHP Adam Kloffenstein to a minor league contract.",
+   "tier": 1
+  },
+  {
    "id": "952741",
    "kind": "signing",
    "date": "2026-12-13",
@@ -3299,6 +3389,18 @@
    "toTeamId": 147,
    "minor": true,
    "desc": "New York Yankees signed free agent RHP Evan Fitterer to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952931",
+   "kind": "signing",
+   "date": "2026-12-13",
+   "playerId": 669193,
+   "nameEn": "Jack Little",
+   "fromTeamId": null,
+   "toTeamId": 115,
+   "minor": true,
+   "desc": "Colorado Rockies signed free agent RHP Jack Little to a minor league contract.",
    "tier": 1
   },
   {
