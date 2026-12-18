@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18 07:28",
+ "asOf": "2026-12-18 14:54",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -833,6 +833,11 @@
    "pos": "P",
    "big": false
   },
+  "656353": {
+   "nameEn": "Tucker Davidson",
+   "pos": "P",
+   "big": false
+  },
   "656427": {
    "nameEn": "Jack Flaherty",
    "pos": "P",
@@ -856,6 +861,11 @@
   "656555": {
    "nameEn": "Rhys Hoskins",
    "pos": "1B",
+   "big": false
+  },
+  "656577": {
+   "nameEn": "Alex Jackson",
+   "pos": "C",
    "big": false
   },
   "656756": {
@@ -1531,6 +1541,11 @@
   "671221": {
    "nameEn": "Drew Waters",
    "pos": "LF",
+   "big": false
+  },
+  "671286": {
+   "nameEn": "Johnathan Rodríguez",
+   "pos": "RF",
    "big": false
   },
   "671289": {
@@ -3232,6 +3247,11 @@
    "nameEn": "Frandy Almonte",
    "pos": "P",
    "big": false
+  },
+  "845430": {
+   "nameEn": "Juandi Nunez",
+   "pos": "P",
+   "big": false
   }
  },
  "moves": [
@@ -3257,6 +3277,18 @@
    "toTeamId": 113,
    "minor": true,
    "desc": "Cincinnati Reds signed free agent RHP Frandy Almonte to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952945",
+   "kind": "signing",
+   "date": "2026-12-17",
+   "playerId": 845430,
+   "nameEn": "Juandi Nunez",
+   "fromTeamId": null,
+   "toTeamId": 121,
+   "minor": true,
+   "desc": "New York Mets signed free agent RHP Juandi Nunez to a minor league contract.",
    "tier": 1
   },
   {
@@ -3308,6 +3340,18 @@
    "tier": 1
   },
   {
+   "id": "952947",
+   "kind": "signing",
+   "date": "2026-12-15",
+   "playerId": 671286,
+   "nameEn": "Johnathan Rodríguez",
+   "fromTeamId": null,
+   "toTeamId": 143,
+   "minor": true,
+   "desc": "Philadelphia Phillies signed free agent RF Johnathan Rodríguez to a minor league contract.",
+   "tier": 1
+  },
+  {
    "id": "952701",
    "kind": "signing",
    "date": "2026-12-14",
@@ -3353,6 +3397,30 @@
    "toTeamId": 115,
    "minor": true,
    "desc": "Colorado Rockies signed free agent RHP Adam Kloffenstein to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952942",
+   "kind": "signing",
+   "date": "2026-12-14",
+   "playerId": 656353,
+   "nameEn": "Tucker Davidson",
+   "fromTeamId": null,
+   "toTeamId": 146,
+   "minor": true,
+   "desc": "Miami Marlins signed free agent LHP Tucker Davidson to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952951",
+   "kind": "signing",
+   "date": "2026-12-14",
+   "playerId": 656577,
+   "nameEn": "Alex Jackson",
+   "fromTeamId": null,
+   "toTeamId": 141,
+   "minor": true,
+   "desc": "Toronto Blue Jays signed free agent C Alex Jackson to a minor league contract.",
    "tier": 1
   },
   {
