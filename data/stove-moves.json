@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-18 14:54",
+ "asOf": "2026-12-19 05:02",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -1271,6 +1271,11 @@
   "666969": {
    "nameEn": "Adolis García",
    "pos": "RF",
+   "big": false
+  },
+  "667803": {
+   "nameEn": "Ernesto Martinez Jr.",
+   "pos": "1B",
    "big": false
   },
   "668227": {
@@ -3255,6 +3260,18 @@
   }
  },
  "moves": [
+  {
+   "id": "952982",
+   "kind": "signing",
+   "date": "2026-12-18",
+   "playerId": 667803,
+   "nameEn": "Ernesto Martinez Jr.",
+   "fromTeamId": null,
+   "toTeamId": 110,
+   "minor": true,
+   "desc": "Baltimore Orioles signed free agent 1B Ernesto Martinez Jr. to a minor league contract.",
+   "tier": 1
+  },
   {
    "id": "952936",
    "kind": "signing",
