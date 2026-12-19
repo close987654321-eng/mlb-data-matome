@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19 09:53",
+ "asOf": "2026-12-19 18:38",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -3302,6 +3302,11 @@
    "nameEn": "Juandi Nunez",
    "pos": "P",
    "big": false
+  },
+  "845432": {
+   "nameEn": "Yorlan Hechavarria",
+   "pos": "P",
+   "big": false
   }
  },
  "moves": [
@@ -3712,6 +3717,18 @@
    "toTeamId": 147,
    "minor": true,
    "desc": "New York Yankees signed free agent RHP Eli Morgan to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "953031",
+   "kind": "signing",
+   "date": "2026-12-12",
+   "playerId": 845432,
+   "nameEn": "Yorlan Hechavarria",
+   "fromTeamId": null,
+   "toTeamId": 135,
+   "minor": true,
+   "desc": "San Diego Padres signed free agent RHP Yorlan Hechavarria to a minor league contract.",
    "tier": 1
   },
   {
