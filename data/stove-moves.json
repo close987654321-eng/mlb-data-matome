@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19 05:02",
+ "asOf": "2026-12-19 09:53",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -1143,6 +1143,11 @@
    "pos": "P",
    "big": false
   },
+  "664670": {
+   "nameEn": "Alejo Lopez",
+   "pos": "2B",
+   "big": false
+  },
   "664702": {
    "nameEn": "Myles Straw",
    "pos": "CF",
@@ -1191,6 +1196,11 @@
   "665048": {
    "nameEn": "Hobie Harris",
    "pos": "P",
+   "big": false
+  },
+  "665506": {
+   "nameEn": "Cristian Pache",
+   "pos": "OF",
    "big": false
   },
   "665665": {
@@ -1266,6 +1276,11 @@
   "666768": {
    "nameEn": "Anderson Pilar",
    "pos": "P",
+   "big": false
+  },
+  "666801": {
+   "nameEn": "Rodolfo Castro",
+   "pos": "SS",
    "big": false
   },
   "666969": {
@@ -1346,6 +1361,11 @@
   "668942": {
    "nameEn": "Josh Rojas",
    "pos": "3B",
+   "big": false
+  },
+  "669060": {
+   "nameEn": "Bryse Wilson",
+   "pos": "P",
    "big": false
   },
   "669145": {
@@ -1583,6 +1603,11 @@
    "pos": "OF",
    "big": false
   },
+  "672696": {
+   "nameEn": "Francisco Acuna",
+   "pos": "SS",
+   "big": false
+  },
   "672712": {
    "nameEn": "Luis Palacios",
    "pos": "P",
@@ -1640,6 +1665,11 @@
   },
   "675916": {
    "nameEn": "James Karinchak",
+   "pos": "P",
+   "big": false
+  },
+  "675989": {
+   "nameEn": "Cody Bolton",
    "pos": "P",
    "big": false
   },
@@ -2213,6 +2243,11 @@
    "pos": "OF",
    "big": false
   },
+  "686482": {
+   "nameEn": "Logan Driscoll",
+   "pos": "C",
+   "big": false
+  },
   "686544": {
    "nameEn": "Nestor Lorant",
    "pos": "P",
@@ -2371,6 +2406,11 @@
   "688363": {
    "nameEn": "Graham Pauley",
    "pos": "3B",
+   "big": false
+  },
+  "688497": {
+   "nameEn": "Taylor Rashi",
+   "pos": "P",
    "big": false
   },
   "688692": {
@@ -2750,6 +2790,11 @@
   },
   "806060": {
    "nameEn": "Luke Dotson",
+   "pos": "P",
+   "big": false
+  },
+  "806609": {
+   "nameEn": "Kasen McCawley",
    "pos": "P",
    "big": false
   },
@@ -3321,6 +3366,42 @@
    "tier": 1
   },
   {
+   "id": "952984",
+   "kind": "signing",
+   "date": "2026-12-16",
+   "playerId": 672696,
+   "nameEn": "Francisco Acuna",
+   "fromTeamId": null,
+   "toTeamId": 112,
+   "minor": true,
+   "desc": "Chicago Cubs signed free agent SS Francisco Acuna to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952991",
+   "kind": "signing",
+   "date": "2026-12-16",
+   "playerId": 664670,
+   "nameEn": "Alejo Lopez",
+   "fromTeamId": null,
+   "toTeamId": 113,
+   "minor": true,
+   "desc": "Cincinnati Reds signed free agent 2B Alejo Lopez to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952993",
+   "kind": "signing",
+   "date": "2026-12-16",
+   "playerId": 669060,
+   "nameEn": "Bryse Wilson",
+   "fromTeamId": null,
+   "toTeamId": 113,
+   "minor": true,
+   "desc": "Cincinnati Reds signed free agent RHP Bryse Wilson to a minor league contract.",
+   "tier": 1
+  },
+  {
    "id": "952735",
    "kind": "signing",
    "date": "2026-12-15",
@@ -3366,6 +3447,18 @@
    "toTeamId": 143,
    "minor": true,
    "desc": "Philadelphia Phillies signed free agent RF Johnathan Rodríguez to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952999",
+   "kind": "signing",
+   "date": "2026-12-15",
+   "playerId": 665506,
+   "nameEn": "Cristian Pache",
+   "fromTeamId": null,
+   "toTeamId": 121,
+   "minor": true,
+   "desc": "New York Mets signed free agent OF Cristian Pache to a minor league contract.",
    "tier": 1
   },
   {
@@ -3438,6 +3531,54 @@
    "toTeamId": 141,
    "minor": true,
    "desc": "Toronto Blue Jays signed free agent C Alex Jackson to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952986",
+   "kind": "signing",
+   "date": "2026-12-14",
+   "playerId": 675989,
+   "nameEn": "Cody Bolton",
+   "fromTeamId": null,
+   "toTeamId": 112,
+   "minor": true,
+   "desc": "Chicago Cubs signed free agent RHP Cody Bolton to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952989",
+   "kind": "signing",
+   "date": "2026-12-14",
+   "playerId": 806609,
+   "nameEn": "Kasen McCawley",
+   "fromTeamId": null,
+   "toTeamId": 112,
+   "minor": true,
+   "desc": "Chicago Cubs signed free agent RHP Kasen McCawley to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "952997",
+   "kind": "signing",
+   "date": "2026-12-14",
+   "playerId": 686482,
+   "nameEn": "Logan Driscoll",
+   "fromTeamId": null,
+   "toTeamId": 146,
+   "minor": true,
+   "desc": "Miami Marlins signed free agent C Logan Driscoll to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "953005",
+   "kind": "signing",
+   "date": "2026-12-14",
+   "playerId": 666801,
+   "nameEn": "Rodolfo Castro",
+   "fromTeamId": null,
+   "toTeamId": 141,
+   "minor": true,
+   "desc": "Toronto Blue Jays signed free agent SS Rodolfo Castro to a minor league contract.",
    "tier": 1
   },
   {
@@ -4047,6 +4188,18 @@
    "toTeamId": 116,
    "minor": true,
    "desc": "Detroit Tigers signed free agent RHP Yosber Sanchez to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "953001",
+   "kind": "signing",
+   "date": "2026-12-09",
+   "playerId": 688497,
+   "nameEn": "Taylor Rashi",
+   "fromTeamId": null,
+   "toTeamId": 147,
+   "minor": true,
+   "desc": "New York Yankees signed free agent RHP Taylor Rashi to a minor league contract.",
    "tier": 1
   },
   {
