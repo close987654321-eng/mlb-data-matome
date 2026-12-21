@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19 18:38",
+ "asOf": "2026-12-22 06:17",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -2133,6 +2133,11 @@
    "pos": "P",
    "big": false
   },
+  "683068": {
+   "nameEn": "Zach Penrod",
+   "pos": "P",
+   "big": false
+  },
   "683079": {
    "nameEn": "Omar Martinez",
    "pos": "C",
@@ -3320,6 +3325,18 @@
    "toTeamId": 110,
    "minor": true,
    "desc": "Baltimore Orioles signed free agent 1B Ernesto Martinez Jr. to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "953082",
+   "kind": "signing",
+   "date": "2026-12-18",
+   "playerId": 683068,
+   "nameEn": "Zach Penrod",
+   "fromTeamId": null,
+   "toTeamId": 110,
+   "minor": true,
+   "desc": "Baltimore Orioles signed free agent LHP Zach Penrod to a minor league contract.",
    "tier": 1
   },
   {
