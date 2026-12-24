@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "asOf": "2026-12-24",
-  "checkedAt": "2026-12-24",
+  "asOf": "2026-12-25",
+  "checkedAt": "2026-12-25",
   "activeUntil": "2027-03-25",
   "ranking": {
     "name": "MLB.com（マーク・ファインサンド記者）",
@@ -446,16 +446,23 @@
     {
       "slug": "tomoyuki-sugano",
       "route": "fa",
-      "asOf": "2026-12-24",
+      "asOf": "2026-12-25",
       "headline": {
-        "ja": "ロッキーズからFAのまま、所属先は決まっていない（Full-Count・12月2日）。12月2日にロックアウトが始まり、MLB球団との契約は止まっている。今季は29試合で12勝12敗・防御率5.37。",
-        "en": "Still a free agent from the Rockies with no team (Full-Count, Dec. 2). The lockout that began Dec. 2 has frozen contracts with MLB clubs. He went 12-12 with a 5.37 ERA in 29 starts this year."
+        "ja": "巨人への復帰が決まった（巨人の発表・12月24日）。3年ぶりの古巣で、背番号は18。MLB球団との契約はロックアウトのため止まっていた。今季はロッキーズで29試合に先発し、12勝12敗・防御率5.37。",
+        "en": "His return to the Giants is set (club announcement, Dec. 24): his first time back in three years, wearing No. 18. Signings with MLB clubs have been frozen by the lockout. He went 12-12 with a 5.37 ERA in 29 starts for the Rockies this year."
       },
       "window": {
-        "ja": "ロックアウトが続くあいだ、MLB球団とは契約できない。契約できるのはロックアウトが明けてから。",
-        "en": "He cannot sign with an MLB club while the lockout lasts; talks resume only after it ends."
+        "ja": "来季はNPBの巨人でプレーする。MLBでのキャリアの続きは、今回の発表では語られていない。",
+        "en": "He will play for the NPB Giants next season. The announcement does not address any future MLB plans."
       },
       "timeline": [
+        {
+          "date": "2026-12-24",
+          "ja": "巨人が12月24日、ロッキーズからFAになっていた菅野智之の入団を発表した。3年ぶりの復帰で背番号は18。球団を通じて「世界で磨いてきたものを全てぶつけて」恩返しすると述べ、目標は日本一とした。スポーツ報知は、MLBがロックアウト中で先行きが見通せないなかでの復帰と伝えている。",
+          "en": "The Giants announced on Dec. 24 that Tomoyuki Sugano, a free agent from the Rockies, is returning to the club after three years, wearing No. 18. Through the club he said he will give everything he honed abroad back to the team and that his goal is a Japan Series title. Sports Hochi reports the return comes with the MLB lockout leaving the outlook unclear.",
+          "source": "https://news.yahoo.co.jp/articles/b9b7da1b1f51a737aa7720a86b2ab6f8cac47deb",
+          "sourceName": "スポーツ報知（Yahoo!ニュース配信）"
+        },
         {
           "date": "2026-12-21",
           "ja": "米誌スポーツ・イラストレイテッドが米国時間12月20日、ロッキーズは菅野智之と再契約すべきではないと報じた。ロッキーズは今季も100敗以上で先発陣を立て直している最中で、菅野は3月の防御率1.93から8月に8.61まで悪化し、最後の7先発で44安打・30自責点だったと指摘した。同誌の論評で、球団の動きではない。菅野は未契約のまま、ロックアウトが明けるまで契約できない。",
@@ -498,7 +505,19 @@
           "source": "https://wtop.com/local-sports/2026/02/rockies-and-right-hander-tomoyuki-sugano-agree-to-a-5-1-million-1-year-contract",
           "sourceName": "AP（WTOP）"
         }
-      ]
+      ],
+      "outcome": {
+        "kind": "signed",
+        "date": "2026-12-24",
+        "team": {
+          "ja": "巨人",
+          "en": "Giants"
+        },
+        "ja": "巨人への復帰が決まった（巨人の発表・12月24日。NPB復帰）。背番号18。契約年数は報じられていない。",
+        "en": "Returning to the NPB Giants (club announcement, Dec. 24). He will wear No. 18. The contract length was not reported.",
+        "source": "https://news.yahoo.co.jp/articles/b9b7da1b1f51a737aa7720a86b2ab6f8cac47deb",
+        "sourceName": "スポーツ報知（Yahoo!ニュース配信）"
+      }
     },
     {
       "slug": "tatsuya-imai",
