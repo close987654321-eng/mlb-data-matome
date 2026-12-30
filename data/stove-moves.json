@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-27 15:33",
+ "asOf": "2026-12-31 02:17",
  "season": 2026,
  "from": "2026-10-29",
  "players": {
@@ -3412,6 +3412,16 @@
    "nameEn": "Yorlan Hechavarria",
    "pos": "P",
    "big": false
+  },
+  "845439": {
+   "nameEn": "Luis Fiallo",
+   "pos": "P",
+   "big": false
+  },
+  "845440": {
+   "nameEn": "Lisandro Sanchez",
+   "pos": "OF",
+   "big": false
   }
  },
  "moves": [
@@ -3917,6 +3927,30 @@
    "toTeamId": 116,
    "minor": true,
    "desc": "Detroit Tigers signed free agent C Sebastián Rivero to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "953464",
+   "kind": "signing",
+   "date": "2026-12-14",
+   "playerId": 845439,
+   "nameEn": "Luis Fiallo",
+   "fromTeamId": null,
+   "toTeamId": 133,
+   "minor": true,
+   "desc": "Athletics signed free agent RHP Luis Fiallo to a minor league contract.",
+   "tier": 1
+  },
+  {
+   "id": "953469",
+   "kind": "signing",
+   "date": "2026-12-14",
+   "playerId": 845440,
+   "nameEn": "Lisandro Sanchez",
+   "fromTeamId": null,
+   "toTeamId": 137,
+   "minor": true,
+   "desc": "San Francisco Giants signed free agent OF Lisandro Sanchez to a minor league contract.",
    "tier": 1
   },
   {
