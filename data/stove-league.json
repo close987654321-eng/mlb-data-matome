@@ -1,7 +1,7 @@
 {
   "season": 2026,
-  "asOf": "2026-12-25",
-  "checkedAt": "2026-12-30",
+  "asOf": "2026-12-31",
+  "checkedAt": "2026-12-31",
   "activeUntil": "2027-03-25",
   "ranking": {
     "name": "MLB.com（マーク・ファインサンド記者）",
@@ -446,7 +446,7 @@
     {
       "slug": "tomoyuki-sugano",
       "route": "fa",
-      "asOf": "2026-12-25",
+      "asOf": "2026-12-31",
       "headline": {
         "ja": "巨人への復帰が決まった（巨人の発表・12月24日）。3年ぶりの古巣で、背番号は18。MLB球団との契約はロックアウトのため止まっていた。今季はロッキーズで29試合に先発し、12勝12敗・防御率5.37。",
         "en": "His return to the Giants is set (club announcement, Dec. 24): his first time back in three years, wearing No. 18. Signings with MLB clubs have been frozen by the lockout. He went 12-12 with a 5.37 ERA in 29 starts for the Rockies this year."
@@ -456,6 +456,13 @@
         "en": "He will play for the NPB Giants next season. The announcement does not address any future MLB plans."
       },
       "timeline": [
+        {
+          "date": "2026-12-24",
+          "ja": "サンケイスポーツによると、菅野智之の巨人での年俸は8億円（金額は推定）。2021年の自己最高額に並び、チーム内の日本選手でトップになる。同紙は、MLBがロックアウトに入ったことが古巣に戻る決断を後押ししたと伝えた。",
+          "en": "Sankei Sports reports Sugano's salary with the Giants is 800 million yen (the figure is an estimate). It ties his career high from 2021 and is the highest among Japanese players on the team. The paper says the MLB lockout pushed him toward returning to his old club.",
+          "source": "https://news.yahoo.co.jp/articles/a74829f5e49fd7ac7187fe205b433e37b19f1c1c",
+          "sourceName": "サンケイスポーツ（Yahoo!ニュース配信）"
+        },
         {
           "date": "2026-12-24",
           "ja": "巨人が12月24日、ロッキーズからFAになっていた菅野智之の入団を発表した。3年ぶりの復帰で背番号は18。球団を通じて「世界で磨いてきたものを全てぶつけて」恩返しすると述べ、目標は日本一とした。スポーツ報知は、MLBがロックアウト中で先行きが見通せないなかでの復帰と伝えている。",
@@ -513,8 +520,8 @@
           "ja": "巨人",
           "en": "Giants"
         },
-        "ja": "巨人への復帰が決まった（巨人の発表・12月24日。NPB復帰）。背番号18。契約年数は報じられていない。",
-        "en": "Returning to the NPB Giants (club announcement, Dec. 24). He will wear No. 18. The contract length was not reported.",
+        "ja": "巨人への復帰が決まった（巨人の発表・12月24日。NPB復帰）。背番号18。年俸は8億円（推定・サンケイスポーツ）。契約年数は報じられていない。",
+        "en": "Returning to the NPB Giants (club announcement, Dec. 24). He will wear No. 18. Salary is 800 million yen (estimate, Sankei Sports). The contract length was not reported.",
         "source": "https://news.yahoo.co.jp/articles/b9b7da1b1f51a737aa7720a86b2ab6f8cac47deb",
         "sourceName": "スポーツ報知（Yahoo!ニュース配信）"
       }
