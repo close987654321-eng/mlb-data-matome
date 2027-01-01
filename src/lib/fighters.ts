@@ -644,11 +644,10 @@ export const FIGHTERS: Fighter[] = [
     shortJa: ['秋元', '強真'],
     sport: 'mma',
     voiceScope: 'domestic',
-    // 次戦は未確定。RIZIN.54 後のマイクで「シェイドゥラエフ×AJ・マッキーの勝者と大晦日ナゴヤドームのメインで」と
-    // 要求したが、対戦は正式発表されていない＋左拳の負傷を本人が明かしている（確定情報のみ載せる＝nextFightJa は持たない）。
+    // 2026-12-31 超RIZIN.6 でシェイドゥラエフのRIZIN&PFLフェザー級王座に挑戦も3R一本負け。次戦は未発表。
     accoladeJa:
       '総合格闘家・JAPAN TOP TEAM所属（通称「The Hunter」、20歳で元RIZINフェザー級王者クレベル・コイケを完封し次期挑戦者に）',
-    record: { wins: 13, losses: 1, draws: 0, kos: 7, asOf: '2026-08-11' },
+    record: { wins: 13, losses: 2, draws: 0, kos: 7, asOf: '2026-12-31' },
     headlineStats: [
       // クレベル撃破時点の年齢（生年月日2006-03-08・当サイト2026-08-06記事で裏取り）
       { value: '20歳', labelJa: '元王者クレベル・コイケを完封した時点の年齢（2026年8月11日）' },
@@ -657,6 +656,14 @@ export const FIGHTERS: Fighter[] = [
     ],
     sameAs: ['https://ja.wikipedia.org/wiki/%E7%A7%8B%E5%85%83%E5%BC%B7%E7%9C%9F'],
     fights: [
+      {
+        date: '2026-12-31',
+        opponentJa: 'ラジャブアリ・シェイドゥラエフ',
+        opponentEn: 'Razhabali Shaydullaev',
+        venueJa: 'バンテリンドーム ナゴヤ（超RIZIN.6 師走の尾張名古屋下剋上祭り）',
+        resultJa: '3R2分23秒一本負け（裸絞め）',
+        noteJa: 'RIZIN＆PFLフェザー級2冠王座に挑戦。3ラウンドまで大きなダメージなくしのいだが力の差を覆せず',
+      },
       {
         date: '2026-08-11',
         opponentJa: 'クレベル・コイケ',
@@ -895,13 +902,20 @@ export const FIGHTERS: Fighter[] = [
     shortJa: ['冨澤', '大智'],
     sport: 'mma',
     voiceScope: 'domestic',
-    // 超RIZIN.5（2026-09-10）のドンマイ川端戦は、川端の左眼窩底骨折（全治2〜3ヶ月）で中止
-    // （RIZIN 公式 2026-08-29 発表）。試合が無かったので record は 2026-06-06 のまま。次戦は未発表。
+    // 延期されていたドンマイ川端戦は2026-12-31 超RIZIN.6で実現し判定0-3負け。次戦は未発表。
     accoladeJa:
       "総合格闘家・FIGHTER'S FLOW所属（BreakingDown出身、通称「闘神」。膝蹴りを武器にRIZIN参戦）",
-    record: { wins: 3, losses: 2, draws: 0, kos: 2, asOf: '2026-06-06' },
+    record: { wins: 3, losses: 3, draws: 0, kos: 2, asOf: '2026-12-31' },
     sameAs: ['https://ja.wikipedia.org/wiki/%E5%86%A8%E6%BE%A4%E5%A4%A7%E6%99%BA'],
     fights: [
+      {
+        date: '2026-12-31',
+        opponentJa: 'ドンマイ川端',
+        opponentEn: 'Donmai Kawabata',
+        venueJa: 'バンテリンドーム ナゴヤ（超RIZIN.6 師走の尾張名古屋下剋上祭り）',
+        resultJa: '判定0-3負け',
+        noteJa: '柔道着を着用したまま臨んだ川端のテイクダウン＆グラウンドコントロールを崩せず全会一致の判定負け',
+      },
       {
         date: '2026-06-06',
         opponentJa: '加藤瑠偉',
@@ -970,11 +984,10 @@ export const FIGHTERS: Fighter[] = [
     shortJa: ['シェイドゥラエフ', 'シェイドラエフ'],
     sport: 'mma',
     voiceScope: 'domestic',
-    // 2026-09-10 のマッキー戦（超RIZIN.5・公式表記「RIZIN＆PFLフェザー級ダブルタイトルマッチ」）を消化。
-    // 次戦は未発表なので nextFightJa は持たない。
+    // 2026-12-31 超RIZIN.6 で秋元強真の挑戦を3R一本で退け5度目の防衛。次戦は未発表。
     accoladeJa:
       'RIZIN＆PFLフェザー級2冠王者・キルギス（2025年5月RIZIN戴冠、2026年9月のダブルタイトルマッチでPFL王座も獲得／RIZIN初のキルギス人選手）',
-    record: { wins: 20, losses: 0, draws: 0, kos: 7, asOf: '2026-09-10' },
+    record: { wins: 21, losses: 0, draws: 0, kos: 7, asOf: '2026-12-31' },
     headlineStats: [
       // ヒーローは record から「通算戦績20-0」「KO率」を自動で出す。ここに 20-0 を再掲すると
       // 同じ数字が2枠に並ぶので、record から読み取れない値だけを置く。
@@ -988,6 +1001,14 @@ export const FIGHTERS: Fighter[] = [
       'https://en.wikipedia.org/wiki/Razhabali_Shaydullaev',
     ],
     fights: [
+      {
+        date: '2026-12-31',
+        opponentJa: '秋元強真',
+        opponentEn: 'Kyoma Akimoto',
+        venueJa: 'バンテリンドーム ナゴヤ（超RIZIN.6 師走の尾張名古屋下剋上祭り）',
+        resultJa: '3R2分23秒一本勝ち（裸絞め）',
+        noteJa: 'RIZIN＆PFLフェザー級2冠王座5度目の防衛。20歳の挑戦者を3ラウンドまで試したうえで仕留めた',
+      },
       {
         date: '2026-09-10',
         opponentJa: 'AJ・マッキー',
